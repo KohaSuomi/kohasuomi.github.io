@@ -20,6 +20,7 @@ Läsnä:
   * Tästä pitäisi jonkun kirjastolaisen olla yhteydessä Storiaan, ongelman kuvaus löytyy tiketistä. Viestin voi laittaa cc:llä Koha-Suomen tukisähköpostiin, jolloin joku kehittäjistä voi tarvittaessa olla vielä teknisenä tukena.  
 * Versionvaihto
   * Onko ongelma vai ei: [Käsittele varausryhmänä -valinta näkyy myös nidevarausta tehdessä](https://github.com/KohaSuomi/Koha-26x/issues/148)
+  * [IntranetUserCSS](https://github.com/KohaSuomi/Koha-26x/wiki/IntranetUserCSS):t käyty läpi. Wikiin on kirjattuna vain muuttuneet ja tarpeettomat rimpsut.
 
 Pohjoisesta etelään
 
