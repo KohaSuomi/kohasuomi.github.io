@@ -1537,12 +1537,13 @@ background-color: #fff2dd;
 }
 ```
 
-### Varoitus niteiden poistamisesta tilauskorin poistamisen yhteydessä
+### Varoitus niteiden poistamisesta tilausrivin poistamisen yhteydessä
 
 Kehitysehdotus bugzillassa: https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41169. Kun tuo menee läpi ja saadaan meille versionvaihdossa, tämän rimpsun voi poistaa.<br />
 Versio: 26.05
 
 ```
+/* Varoitus niteiden poistamisesta tilausrivin poistamisen yhteydessä */
 html[lang='en'] > body#acq_cancelorder div.alert-warning h1:after { 
   content: "Items attached to this order will be deleted."; 
   display: block; 
