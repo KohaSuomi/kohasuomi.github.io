@@ -1123,7 +1123,7 @@ body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfi
 Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139).
 
 Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Versio: 26.05
 
 ```
 /* Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi. Valikot tulevat näkyville, kun klikkaa Näytä rajaukset -linkkiä */
