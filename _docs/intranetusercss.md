@@ -1334,7 +1334,7 @@ color:red;
 ### Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle
 
 Tarpeellisuus: Suositeltava<br />
-Versio: 24.05
+Versio: 26.05
 
 ```
 /* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
@@ -1343,7 +1343,7 @@ tr:hover td { background-color:#f8fcf6 !important; }
 
 ### Koha-logon piilotus virkailijaliittymän vasemmasta reunasta
 
-Versio: 24.05
+Versio: 26.05
 
 ```
 /* Yläkulman Koha-logon piilotus */
@@ -1352,14 +1352,14 @@ Versio: 24.05
 }
 ```
 
-### OpenDocument-vaihtoehdon piilotus raporteista
+### OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa
 
 Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Versio: 26.05
 
 ```
-/* OpenDocumentin piilotus raporteista */
-body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: none;}
+/* OpenDocument-vaihtoehdon piilotus Lataa-valikosta raporttien tuloksissa */
+body#rep_guided_reports_start.rep a#ods.dropdown-item {display: none;}
 ```
 
 ### Kimpan logo näkyviin yläpalkkiin
