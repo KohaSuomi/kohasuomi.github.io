@@ -1365,7 +1365,7 @@ body#rep_guided_reports_start.rep a#ods.dropdown-item {display: none;}
 ### Kimpan logo näkyviin yläpalkkiin
 
 Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Versio: 26.05
 
 ```
 /* Kimpan logo näkyviin yläreunaan */
@@ -1390,7 +1390,7 @@ Versio: 24.05
 Tällä saa säädettyä mustan yläpalkin leveämmäksi, mutta huomioi, että se vaikuttaa myös alareunan palkin leveyteen samalla.
 
 Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Versio: 26.05
 
 ```
 /* Musta yläpalkki leveämmäksi - tarvittaessa vain */
@@ -1402,7 +1402,7 @@ Versio: 24.05
 ### Lisää kimpan logo kirjautumissivulle
 
 Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Versio: 26.05
 
 Kimpan logo kirjautumissivulle base64-muodossa. Muista tehdä koodi oman kimpan logosta ja vaihtaa se rimpsuun, tässä esimerkissä on Vaaran logo.
 ```
@@ -1420,20 +1420,8 @@ background-repeat: no-repeat;
 ### Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Palauta niteet'
 
 Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Versio: 26.05
 
-Tästä on kaksi eri versiota, joista toinen toimii uudemmilla Firefox-selaimilla ja toinen vanhemmilla.
-
-Tämä toimii vanhemmilla Firefox-versiolla kuin 121. Käytä tätä, jos et ole varma, että kaikilla käyttäjillä on uudempi versio.
-```
-/* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Palauta niteet' */
-body#tools_batchMod-edit div#cataloguing_additem_newitem
-fieldset.rows:nth-child(4),
-body#tools_batchMod-edit div#cataloguing_additem_newitem
-fieldset.rows:nth-child(5) { display:none; }
-```
-
-Tämä toimii vain Firefox-versiosta 121 alkaen.
 ```
 /* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' */
 body#tools_batchMod-edit fieldset:has(select#exclude_from_local_holds_priority),
@@ -1443,7 +1431,7 @@ body#tools_batchMod-edit fieldset:has(select#mark_items_returned) { display: non
 ### Piilota Uusi/Renew-vaihtoehto yläpalkista
 
 Tarpeellisuus: Suositeltava<br />
-Versio: 24.05
+Versio: 26.05
 
 Muutettu JS-rimpsusta CSS-rimpsuksi versiossa 23.11.
 
