@@ -331,7 +331,7 @@ a#updatechild.dropdown-item { display: none; }
 ### Piilota Verkkokirjasto-vaihtoehto Viestin lisäys -popupista
 
 Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Versio: 26.05
 
 ```
 /* Piilota Verkkokirjasto-vaihtoehto Viestin lisäys-popupista */
