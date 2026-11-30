@@ -1434,12 +1434,30 @@ $(document).ready(function() {
 ### Nidehaun tyhjennys-linkki
 
 Tarpeellisuus: Vapaaehtoinen
+
 Versio: 25.05
 
 ```
 // Nidehaun tyhjennys linkki.
 function tyhjenna_valinnat() {
  window.location.reload(true);
+}
+$(document).ready(function() {
+  $('body#catalog_itemsearch div#toolbar').append('<div class="btn-group"><a onclick="tyhjenna_valinnat(); return false;" href="#" class="btn btn-sm btn-link" id="nidehakuTyhjenna"><i class="fa fa-trash"></i><span> Tyhjennä kentät</span></a></div>');
+});
+//LOPPU
+```
+
+Tarpeellisuus: Vapaaehtoinen
+
+Versio: 26.05
+
+```
+// Nidehaun tyhjennys linkki.
+function tyhjenna_valinnat() {
+  var url = window.location.href;
+  url = url.split('?')[0];
+  window.location.assign(url);
 }
 $(document).ready(function() {
   $('body#catalog_itemsearch div#toolbar').append('<div class="btn-group"><a onclick="tyhjenna_valinnat(); return false;" href="#" class="btn btn-sm btn-link" id="nidehakuTyhjenna"><i class="fa fa-trash"></i><span> Tyhjennä kentät</span></a></div>');
