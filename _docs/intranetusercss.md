@@ -61,7 +61,7 @@ Versio 24.05
 ### Piilota Tiedot-sivulla Alternative contact / Vaihtoehtoinen yhteys -osio
 
 Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Versio: 26.05
 
 ```
 /* Piilota Tiedot-sivulla Alternative contact / Vaihtoehtoinen yhteys -osio */ 
