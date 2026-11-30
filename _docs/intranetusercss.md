@@ -1466,8 +1466,8 @@ body#circ_request.reserve div.hint { margin-left: initial; } /* Palauttaa varauk
 
 ### Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa
 
-Tarpeellisuus: Vapaaehtoinen<br />
-Versio: 24.05
+Tarpeellisuus: Vapaaehtoinen eikä edes enää tarpeen, koska modaalissa näkyy vain ne nappulat, joihin käyttäjällä on oikeus<br />
+Versio: 26.05
 
 Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esikatsele SQL -vaihtoehto, koska modaalissa olevat napit eivät kaikki noudata käyttäjäoikeuksia. Liittyy [tikettiin #1346](https://github.com/KohaSuomi/Koha/issues/1346).
 ```
