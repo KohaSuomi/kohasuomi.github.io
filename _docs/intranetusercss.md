@@ -579,7 +579,7 @@ Versio: 26.05
 Täällä pyritään estämään se, että virkailija ei vahingossa hae tietokannan kaikkia asiakastietoja listalle, jolloin kaikille listalla oleville tehdään muutoslokiin merkintä asiakastietojen katselusta.
 
 Tarpeellisuus: Suositeltava<br />
-Versio: 25.05
+Versio: 26.05
 
 ```
 /* Piilota asiakashaun tuloksista "Kaikki"-vaihtoehto*/
