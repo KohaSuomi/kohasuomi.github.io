@@ -16,10 +16,26 @@ Muistioiden laadinnassa voidaan hyödyntää huhtikuusta 2026 alkaen kielimallei
 ## Viikko 49
 
 Aika: Ma 30.11. klo 9<br/>
-Läsnä:
+Läsnä: Johanna, Lari, Ari, Pasi, Emmi, Kodo ja Anneli
 
 ### Vastuuttomat tiketit
 * [kaikki tiketit](https://github.com/issues?q=is%3Aopen+is%3Aissue+owner%3AKohaSuomi+archived%3Afalse+sort%3Aupdated-desc+no%3Aassignee+-repo%3AKohaSuomi%2FBugiton+-repo%3AKohaSuomi%2FFinna-kehitysehdotukset)
+
+### Viikolla 48 tehtyä
+
+#### Johanna
+- [Kirjemuotoiset saapumisilmoitukset eivät muodostu](https://github.com/KohaSuomi/Koha-26x/issues/142): kommentoitu Suomi.fi-viestipohjan toiminnasta.
+- [Hyllyjen noutopaikat -ylläpito: prioriteetin pudotusvalikko ei näytä arvoja hyllyjen kokonaismäärää suurempina](https://github.com/KohaSuomi/Koha-26x/issues/146): tiketti avattu ja vastuutettu.
+- [Editx: Toistetut tilaukset eivät yhdisty, koska ISBN-täsmätyksessä haetaan vain ensimmäinen tunniste](https://github.com/KohaSuomi/koha-plugin-editx/issues/17): tiketti suljettu.
+- [Raportteri-liitännäinen: Aineiston kasaaminen kaatuu kesken ajon](https://github.com/KohaSuomi/koha-plugin-report-services/issues/21): tiketti avattu.
+- [Ympäristöjen symlinkit ajantasalle cronjobs-hakemistossa.](https://github.com/KohaSuomi/koha-suomi-utility/issues/127): vastuutettu; korjattu virheelliset symlinkkipolut next-ympäristöissä.
+- [Kohan tietoturva-skannaus: suunnitelma (SAST + SCA), ksdev/ks26 + ks25 (tuotanto)](https://github.com/KohaSuomi/koha-suomi-utility/issues/181): vastuutettu;
+- [Haaranimeämiskäytännön automaattinen valvonta GitHubissa (ruleset/Action)](https://github.com/KohaSuomi/koha-suomi-utility/issues/182): vastuutettu yhdessä emta001:n kanssa; lisätty haaran nimen tarkistava toiminto.
+- [Tietosuojan vaikutusarviointi Koha Rovaniemi 8.12. mennessä.](https://github.com/KohaSuomi/koha-suomi-utility/issues/183): tiketti avattu ja vastuutettu; koostettu vaikutusarviointidokumentti.
+- koha-suomi-utility: jatkettu Kohan tietoturva-skannauksen työnkulun viimeistelyä (Perl::Critic-suodatus, Semgrep-yhteenveto koodikatkelmineen, haavoittuvuusraportit) ja lisätty haaranimeämiskäytännön valvonta.
+- Koha-26x: lisätty haaranimeämiskäytännön tarkistus ks26-haaraan ja jatkettu hyllyjen noutopaikkojen (Bug 39140) kehitystä.
+- koha-plugin-strong-identification: lisätty Suomi.fi OIDC -suunnitelma.
+- Ajettu tati-nextille Bibframe konversio, tutkitaan tuloksia.
 
 ## Viikko 48
 
