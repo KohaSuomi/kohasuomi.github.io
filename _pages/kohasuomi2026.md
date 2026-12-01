@@ -37,6 +37,18 @@ Läsnä: Johanna, Lari, Ari, Pasi, Emmi, Kodo ja Anneli
 - koha-plugin-strong-identification: lisätty Suomi.fi OIDC -suunnitelma.
 - Ajettu tati-nextille Bibframe konversio, tutkitaan tuloksia.
 
+#### Emmi
+
+- [Häiriö sähköpostien lähetyksessä 24.11. klo 12.45 - 25.11. klo 12.10](https://github.com/KohaSuomi/Koha/issues/2582): Palvelimella tehtyjen muutosten vuoksi sähköpostit eivät välttämättä päätyneet asiakkaille asti. Sähköpostitse lähteviä varausten saapumisilmoituksia lähetetty uudestaan 3.12 ja 4.12
+- [Kaikkien asiakastietojen haun esto - ksdev/ks-0143-KOHA-467-prevent-search-for-all-patrons](https://github.com/KohaSuomi/Koha-26x/issues/32): Tyhjän haun tekeminen poistaa käytöstä Haku-napin, joka vapautuu vain tyhjennä napista tai päivittämällä sivun. Samoin teksti "Please fill out this field" ei enää muotoudu oikein.
+- [Asetus AllowRenewalLimitOverride ei toimi kuvatunlaisesti](https://github.com/KohaSuomi/Koha-26x/issues/144): Korjaus viety testattavaksi nexteille.
+- Next-ympäristöihin lisättävien kehityshaaroihin lisättiin validointia, testattu validoinnin toimivuutta. 
+- Liitännäisten käännöksien korjausta, käännökset viety next-ympäristöihin testattavaksi
+- Perintäpalvelu Reviren palvelin vaihtuu, toimitettu vaihtoon tarvittavat tiedot, sovittava vielä vaihdon ajankohta
+- Suomi.fi-tunnistautumisen rajapinnan dokumentaatioon tutustuminen
+- Kifi-tilastoaineiston lähettävän skriptin korjaus ja datan lähettäminen Kifin palvelimelle
+- Versionvaihto-projektin testattuja tikettejä suljettu
+
 ## Viikko 48
 
 Aika: Ma 23.11. klo 9<br/>
