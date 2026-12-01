@@ -15,6 +15,29 @@ Koha-Suomen asiantuntijaryhmään kuuluvat kokouksesta 8/2026 lähtien Leena Kin
 
 Asiantuntijaryhmän valitsee kerran vuodessa Koha-Suomen hallitus.
 
+## Esityslista 11/2026
+
+Aika: Tiistai 8.12.2026 klo 13<br />
+Läsnä:
+
+### 1. Ajankohtaiset
+
+### 2. Tiekartan uudistus
+
+Jatketaan tiekartan läpikäyntiä ja käydään läpi tikettien kuvaukset ja ovatko tiketit tarpeellisia ylipäänsä.
+
+[Alustava versio uudesta Tiekartta-projektista](https://github.com/orgs/KohaSuomi/projects/23)
+
+### 3. Käsiteltävät kehitysehdotukset
+* [Kohan itsepalvelutoimintoon huomautus uudelleen käsiteltävästä niteestä #2536](https://github.com/KohaSuomi/Koha/issues/2536)
+  * Siirretty edellisestä kokouksesta.
+* [Arkistoitujen taulujen säilytysaika #2506](https://github.com/KohaSuomi/Koha/issues/2506) 
+  * Jatketaan asian käsittelyä.
+
+### 4. Muut asiat
+
+### 5. Seuraava kokous
+
 ## Muistio 10/2026
 
 Aika: Maanantai 16.11.2026 klo 14<br />
