@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 49
 
 Aika: Ti 1.12.2026 klo 9.15<br />
-Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI)
+Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Anneli Österman (Koha-Suomi)
 
 **Yhteiset**
 * [Konsoliin virheilmoitus cookiesta](https://github.com/KohaSuomi/Koha-26x/issues/140)
@@ -21,8 +21,9 @@ Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI)
 * Versionvaihto
   * Onko ongelma vai ei: [Käsittele varausryhmänä -valinta näkyy myös nidevarausta tehdessä](https://github.com/KohaSuomi/Koha-26x/issues/148)
   * [IntranetUserCSS](https://github.com/KohaSuomi/Koha-26x/wiki/IntranetUserCSS):t käyty läpi. Wikiin on kirjattuna vain muuttuneet ja tarpeettomat rimpsut.
+  * JS-rimpsujen osalta käykää omanne läpi ja jos niissä on ongelmia, huhuilkaa Versionvaihto-kanavalla, kenen tekemä se on ja kuka voisi sen korjata. Korjatun rimpsun voisi sitten laittaa [IntranetUserJS-kirjastoon](https://koha-suomi.fi/dokumentaatio/intranetuserjs/).
 
-Pohjoisesta etelään
+Lähtö Lapista (muutetaan tästä lähtien kiertäväksi aloitus, ensi kerralla OUTI, sitten Siili jne)
 
 **OUTI**
 * Varausjonojen priorisointitestaus vaatii uuden ohjeistuksen, kun noudettavana oleva varaus pitää siirtää noudettavaksi toiseen kirjastoon.
