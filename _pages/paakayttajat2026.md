@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 49
 
 Aika: Ti 1.12.2026 klo 9.15<br />
-Läsnä:
+Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI)
 
 **Yhteiset**
 * [Konsoliin virheilmoitus cookiesta](https://github.com/KohaSuomi/Koha-26x/issues/140)
@@ -24,12 +24,16 @@ Läsnä:
 
 Pohjoisesta etelään
 
+**OUTI**
+* Varausjonojen priorisointitestaus vaatii uuden ohjeistuksen, kun noudettavana oleva varaus pitää siirtää noudettavaksi toiseen kirjastoon.
+* Normi ylläpitoa ja tukitöitä.
+
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-49) - [Palaa sivun alkuun](/paakayttajat2026)
 
 ## Viikko 48
 
 Aika: Ti 24.11.2026 klo 9.15<br />
-Läsnä: Anni Mäki-Mantila (Vaski), Anneli Österman ja Emmi Takkinen (Koha-Suomi), Kati Sillgren (Helle), Maria Joona ja Pia Kusmin (Lappi), Erika Miettinen ja Elina Uotila (Kirkes), Hanna Ikonen (Lumme), Janne Seppänen ja Lauri Hänninen (Lastu), Roosa Väisänen ja Tuomas Kunttu (Kyyti), Auli Rantasalo (Vaara), Reetta Pihlaja (Siilinjärvi)
+Läsnä: Anni Mäki-Mantila (Vaski), Anneli Österman ja Emmi Takkinen (Koha-Suomi), Kati Sillgren (Helle), Maria Joona ja Pia Kusmin (Lappi), Erika Miettinen ja Elina Uotila (Kirkes), Hanna Ikonen (Lumme), Janne Seppänen ja Lauri Hänninen (Lastu), Roosa Väisänen ja Tuomas Kunttu (Kyyti), Auli Rantasalo (Vaara), Reetta Pihlaja (Siilinjärvi), Pirkko-Liisa Lauhikari, Katariina Pohto ja Piia Semenoff (OUTI)
 
 **Yhteiset**
 * Versionvaihto
@@ -75,6 +79,9 @@ Etelästä pohjoiseen
 * Suomi.fi-käyttöönotto ei ole edennyt kunnassa, yritetään taas kysellä sen perään
 * Paperisten noutoilmoitusten lakkaaminen ei kuitenkaan ole ylitsepääsemätön este, niitä on ollut vain vähän, ja henkilökuntaa ja asiakkaita tiedottomalla ne vähätkin saadaan aika hyvin loppumaan. Henkilökuntaa on jo muistuteltu asiasta.
 * Muuten ei mitään erikoista.
+
+**OUTI**
+* Normi ylläpitoa ja tukitöitä.
 
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-48) - [Palaa sivun alkuun](/paakayttajat2026)
