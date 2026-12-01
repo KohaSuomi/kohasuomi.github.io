@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 49
 
 Aika: Ti 1.12.2026 klo 9.15<br />
-Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Anneli Österman (Koha-Suomi), Kati Sillgren (Helle), 
+Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Anneli Österman (Koha-Suomi), Kati Sillgren (Helle), Hanna Ikonen (Lumme)
 
 **Yhteiset**
 * [Konsoliin virheilmoitus cookiesta](https://github.com/KohaSuomi/Koha-26x/issues/140)
@@ -28,6 +28,9 @@ Lähtö Lapista (muutetaan tästä lähtien kiertäväksi aloitus, ensi kerralla
 **OUTI**
 * Varausjonojen priorisointitestaus vaatii uuden ohjeistuksen, kun noudettavana oleva varaus pitää siirtää noudettavaksi toiseen kirjastoon.
 * Normi ylläpitoa ja tukitöitä.
+
+**Lumme**
+* Normaalia ylläpitoa.
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-49) - [Palaa sivun alkuun](/paakayttajat2026)
 
