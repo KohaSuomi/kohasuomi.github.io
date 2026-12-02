@@ -1510,6 +1510,26 @@ Hakukenttiä eli indeksejä pystyy myös lisäämään taulukkoon. Se onnistuu k
 
 Huom! Koha-Suomen kimpoilla on yhdessä sovitut hakukentät, joten käytännössä hakukenttiä ei voi meillä lisätä tätä kautta.
 
+#### 28.1.2 Hakukenttien poistaminen
+
+Manuaalisesti poistettuja hakukenttiä voi poistaa. Oletushakukenttiä ei voi poistaa, koska ne ovat välttämättömiä Kohan tiedonhaun kannalta.
+
+Huom! Koha-Suomen kimpoilla on yhdessä sovitut hakukentät, joten käytännössä hakukenttiä ei voi meillä poistaa tätä kautta.
+
+### 28.2 Nimeketietueet
+
+Nimeketietueet-välilehdellä näytetään, mihin MARC-kenttiin hakukentät on kytketty Kohassa.
+
+![](/assets/files/docs/Asetukset/hakukoneenasetukset1.png)
+
+* _Hakukenttä_: Hakukenttä, joka on määritetty Hakukentät-välilehdellä. Hakukenttiä voi voidaan toistaa ja yhdistää useampaan MARC-kenttään.
+* _Järjestettävissä_: osoittaa, käytetäänkö tätä määritystä käyttää tulosten järjestämiseen haussa. Esimerkiksi title-indeksissä on määritettynä useita eri MARC-kenttiä, mutta vain 245-kenttää käytetään tulosten järjestämiseen.
+* _Fasetoitavissa_: osoittaa, voidaanko tätä hakukenttää käyttää faseteissa.
+* _Altis_: osoittaa, käytetäänkö tätä hakukenttää pikahaussa.
+* _Haettavissa_: määrittelee, käytetäänkö tätä hakukenttää haussa.
+* _Suodata_: vaikuttaa siihen, miten tiedot indeksoidaan. Välimerkitys-valinnalla poistetaan välimerkit. Jos mitään valintaa ei tehdä, tiedot tallennetaan indeksiin sellaisenaan.
+* _Vastaavuus_: tähän määritetään MARC-kenttä, jonka tietoja haetaan.
+
 ## 29. Rahayksiköt ja vaihtokurssit
 
 ## 30. Budjetit
