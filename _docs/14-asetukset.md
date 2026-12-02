@@ -1502,6 +1502,13 @@ Hakukentät-välilehdellä näytetään kaikki hakukentät eli indeksit, joita E
   * Maantieteellinen piste: maantieteellinen leveysaste- ja pituusastearvo
 * _Painotus_: Positiivinen numeerinen arvo, jolla voidaan painottaa hakukentän "tärkeyttä" yksinkertaisissa hauissa. Mitä korkeampi arvo, sen "tärkeämpi" hakukenttä on relevanssin mukaan hakutuloksia järjestettäessä. Huomioi: Painotettu haku toimii vain bibliografisten tietueiden haussa, ei auktoriteettihaussa. Se toimii myös ainoastaan ​​yksinkertaisessa haussa / pikahaussa, ellei tarkennetussa haussa ole valittu ”Käytä kenttäpainotuksia haussa”.
 * _Haettavissa_: Asetuksessa määritetään, onko hakukenttä käytettävissä virkailijaliittymässä ja/tai Kohan verkkokirjastossa OPACissa.
+* _Poista_: Hakukentän saa poistettua Poista-napista.
+
+#### 28.1.1 Hakukenttien lisääminen
+
+Hakukenttiä eli indeksejä pystyy myös lisäämään taulukkoon. Se onnistuu kirjoittamalla uuden hakukentän tiedot alimmaiselle tyhjälle riville ja valitsemalla sitten _+Lisää_ rivin viimeisestä sarakkeesta.
+
+Huom! Koha-Suomen kimpoilla on yhdessä sovitut hakukentät, joten käytännössä hakukenttiä ei voi meillä lisätä tätä kautta.
 
 ## 29. Rahayksiköt ja vaihtokurssit
 
