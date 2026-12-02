@@ -1125,6 +1125,87 @@ $(document).ready(function() {
 /// LOPPU ///
 ```
 
+### Lisää tarkan haun Hakutulokset-sivulle nappi, jolla tehdään nidehaku valituista tietueista
+
+Tämä koodinpätkä luo tarkan haun hakutulokset-sivulle "Näytä niteet"-napin. Valitsemalla hakutuloksista tietueita checkboxilla ja klikkaamalla luotua nappia avautuu valittujen tietueiden nidelistaus Kohan nidehakuun.
+
+**HUOM!** Lisää Kohan ylläpidossa Nidehakukentät-listaan uusi kenttä, Tietuenumero 999$c. Ilman tätä haku ei toimi.
+
+Versio: 26.05
+
+```
+/* Lisää tarkan haun Hakutulokset-sivulle nappi, jolla tehdään nidehaku valituista tietueista */
+/// ALKU ///
+$(document).ready(function () {
+
+  if ($('body#catalog_results').length === 0) {
+      return;
+  }
+
+  if (!$('#show_items').length) {
+    $('#selection_ops').append(`
+      <div class="btn-group">
+  <a class="btn btn-default btn-xs" id="show_items" href="#">
+        <i class="fa fa-book"></i> Näytä niteet
+      </a>
+      </div>
+    `);
+  }
+
+  $(document).on('click', '#show_items', function (e) {
+      e.preventDefault();
+
+      let biblionumbers = [];
+
+      $('input[type="checkbox"\]:checked').each(function () {
+          const val = $(this).val();
+
+          if (val && /^\d+$/.test(val)) {
+              biblionumbers.push(val);
+          }
+      });
+
+      biblionumbers = [...new Set(biblionumbers)];
+
+      if (!biblionumbers.length) {
+          alert('Valitse vähintään yksi tietue.');
+          return;
+      }
+
+      const searchPart = biblionumbers
+          .map(bib => `f=marc%3A999%24c&op=like&q=${encodeURIComponent(bib)}`)
+          .join('&c=or&');
+
+      const url =
+          '/cgi-bin/koha/catalogue/itemsearch.pl?' +
+          'homebranch_op=%3D' +
+          '&holdingbranch_op=%3D' +
+          '&location_op=%3D' +
+          '&itype_op=%3D' +
+          '&ccode_op=%3D' +
+          '&notforloan_op=%3D' +
+          '&itemlost_op=%3D' +
+          '&withdrawn_op=%3D' +
+          '&damaged_op=%3D' +
+          '&onloan=' +
+          '&' + searchPart +
+          '&itemcallnumber_from=' +
+          '&itemcallnumber_to=' +
+          '&issues_op=%3E' +
+          '&issues=' +
+          '&datelastborrowed_op=%3E' +
+          '&datelastborrowed=' +
+          '&undefined=' +
+          '&format=shareable';
+
+      window.open(url, '_blank', 'noopener,noreferrer');
+  });
+});
+/// LOPPU ///
+```
+
+
+
 ---
 
 ## Luettelointi, niteiden muokkaus ja kausijulkaisut
