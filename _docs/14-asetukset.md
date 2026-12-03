@@ -1548,6 +1548,37 @@ Kaikki käyttöliittymän kautta tehdyt muutokset katoavat, jos napsautat ”Nol
 
 Huom! Koha-Suomen kimpoilla on yhdessä sovitut hakukentät, joten käytännössä määrityksiä ei voi tehdä meillä tätä kautta.
 
+#### 28.2.2 Indeksimäärityksen poistaminen
+
+Indeksimäärityksen voi poistaa valitsemalla _Poista_ halutun rivin viimeisessä sarakkeessa.
+
+Osa määrityksiä ovat välttämättömiä Kohan tiedonhaun toiminnan kannalta, eikä niitä voi poistaa.
+
+Jos näihin arvoihin tehdään muutoksia tai poistetaan määrityksiä, pitää tehdä täydellinen uudelleenindeksointi ennen kuin uudet määritykset tulevat voimaan tiedonhaussa.
+
+### 28.2.3 Fasettien järjestys
+
+Tässä osiossa pystyt muokkaamaan fasettien näkymistä virkailijaliittymässä ja Kohan omassa verkkokirjastossa.
+
+![](/assets/files/docs/Asetukset/hakukoneenasetukset2.png)
+
+* _Hakukenttä_:  Hakukenttä, joka on määritetty Hakukentät-välilehdellä.
+* _Otsikko_: Hakukentän otsikko, joka on määritetty Hakukentät-välilehdellä.
+* _Auktorisoitu arvo_: Joillekin faseteille on mahdollista määrittää auktorisoitu arvo, jolloin fasetin arvojen kuvauksina näytetään auktorisoitujen arvojen kuvaukset. Osalla faseteista on kovakoodattuna jokin auktorisoitu arvo, kuten LOC hyllypaikalle ja CCODE kokoelmille.
+
+Fasettien keskinäistä järjestystä voi muuttaa raahaamalla ne haluttuun järjestykseen. Ota hiirellä kiinni siirrettävästä fasetista ja raahaa se haluttuun kohtaan listaa.
+
+Jos haluat muuttaa fasetin otsikkoa, se on tehtävä Hakukentät-välilehdellä.
+
+Fasetin voi poistaa valitsemalla sen kohdalla _Poista_.
+
+Uuden fasetin lisääminen:
+* Lisää tarvittava hakukenttä, jos sitä ei ole vielä olemassa.
+* Lisää Nimeketietueet-välilehdellä halutulle hakukentälle _Fasetoitavissa_-kohtaan valinnaksi "Kyllä".
+* Lisää fasetti Fasettien järjestys -tauluun käyttämällä viimeistä tyhjää riviä ja valitse rivin lopusta _+Lisää_.
+
+Huomaa, että jos lisäät uudelle hakukentälle fasetoitavuuden, pitää tehdä täydellinen uudelleenindeksointi ennen kuin uusi fasetti toimii. Jos hakekenttä oli ennestään fasetoitavissa, niin uudelleenindeksointia ei tarvitse tehdä.
+
 ## 29. Rahayksiköt ja vaihtokurssit
 
 ## 30. Budjetit
