@@ -1529,6 +1529,24 @@ Nimeketietueet-välilehdellä näytetään, mihin MARC-kenttiin hakukentät on k
 * _Haettavissa_: määrittelee, käytetäänkö tätä hakukenttää haussa.
 * _Suodata_: vaikuttaa siihen, miten tiedot indeksoidaan. Välimerkitys-valinnalla poistetaan välimerkit. Jos mitään valintaa ei tehdä, tiedot tallennetaan indeksiin sellaisenaan.
 * _Vastaavuus_: tähän määritetään MARC-kenttä, jonka tietoja haetaan.
+  * Määritys voi sisältää koko MARC-kentän tai tietyn MARC-osakentän. Osakentät voidaan indeksoida yksittäin tai yhtenä arvona. Esimerkkejä:
+    * "520" indeksoi kaikkien 520-kentän osakenttien tiedot. Jokainen osakenttä indeksoidaan yksittäisinä arvoina.
+    * "100a" indeksoi vain 100$a-osakentän arvon.
+    * "020az indeksoi 020-kentän osakenttien $a ja $z arvot yksittäisinä arvoina.
+    * "245(abp) indeksoi 245-kentän osakenttien $a, $b ja $p arvot yhtenä arvona.
+    * "leader_/6" indeksoi nimiön (000) merkkipaikan 6 arvon.
+    * "007_/0" indeksoi kiinteämittaisen kentän 007 merkkipaikan 0 arvon.
+    * "008_/15-17" indeksoi kiinteämittaisen kentän 008 merkkipaikkojen 15-17 arvot yhtenä arvona.
+
+#### 28.2.1 Indeksimäärityksen lisääminen
+
+Uuden indeksimäärityksen voi lisätä taulukon alimmaisella, tyhjällä rivillä täyttämällä kenttien arvot ja valitsemalla sitten "Lisää" rivin viimeisessä sarakkeessa.
+
+Jos näihin arvoihin tehdään muutoksia tai lisätään uusia määrityksiä, pitää tehdä täydellinen uudelleenindeksointi ennen kuin uudet määritykset tulevat voimaan tiedonhaussa.
+
+Kaikki käyttöliittymän kautta tehdyt muutokset katoavat, jos napsautat ”Nollaa määritykset” -painiketta tai jos uudelleenindeksointi suoritetaan käyttämällä --reset- tai -r-parametria. ”Nollaa määritykset” -painike ja --reset-parametri palauttavat asetukset oletusarvoihin.
+
+Huom! Koha-Suomen kimpoilla on yhdessä sovitut hakukentät, joten käytännössä määrityksiä ei voi tehdä meillä tätä kautta.
 
 ## 29. Rahayksiköt ja vaihtokurssit
 
