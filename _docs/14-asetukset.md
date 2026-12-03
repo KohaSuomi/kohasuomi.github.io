@@ -1605,6 +1605,33 @@ Voit lisätä ja poistaa auktoriteettien MARC-kenttien määrityksiä samalla ta
 
 ## 29. Rahayksiköt ja vaihtokurssit
 
+Jos tilauksia tehdään useammalla eri valuutalla, voi Rahayksiköt ja vaihtokurssit -sivulla määrittää eri valuuttojen vaihtokurssit, jolloin Hankinta-moduuli osaa laskea oikein budjetissa kulutetut määrärahat.
+
+![](/assets/files/docs/Asetukset/rahayksikot.png)
+
+* _Rahayksikkö_: rahayksikön tunnus. Oletusrahayksiköille käytetään ISO-koodeja (esim. USD Yhdysvaltojen dollareille)
+* _Kurssi_: vaihtokurssi, jota käytetään laskettaessa hintoja omassa rahayksikössä. Tämä arvo ei päivity automaattisesti, joten se pitää tarvittaessa päivittää manuaalisesti.
+* _Merkki_: rahayksikön symboli (esim. $ tai €)
+* _Viimeksi päivitetty_: päivämäärä, jolloin rahayksikön tietoja on viimeksi päivitetty Kohassa.
+* _Aktiivinen_: aktiivinen rahayksikkö on oletus, jota Kohassasi käytetään pääsääntöisesti.
+* _Arkistoitu_: arkistoiduilla rahayksiköillä lukee sarakkeessa "Kyllä". Arkistoituja rahayksikköjä ei voi käyttää Hankinnat-moduulissa. Rahayksiköitä ei voi manuaalisesti arkistoida vaan ne arkistoituu automaattisesti, kun rahayksikkö poistuu käytöstä.
+
+### 29.1 Uuden rahayksikön lisääminen
+
+Uuden rahayksikön voi lisätä valitsemalla _Uusi rahayksikkö_.
+
+![](/assets/files/docs/Asetukset/rahayksikot1.png)
+
+* _Rahayksikkö_: rahayksikön tunnus. Tämä voi olla ISO-koodi, mutta myös muu koodi. Jos käytät muuta koodia, muista täyttää ISO-koodi -kenttä. Oletusrahayksiköille käytetään ISO-koodeja (esim. USD Yhdysvaltojen dollareille). Tähän kenttään voi laittaa maksimissaan 10 merkkiä.
+* _Kurssi_: vaihtokurssi, jota käytetään laskettaessa hintoja omassa rahayksikössä. Tämä arvo ei päivity automaattisesti, joten se pitää tarvittaessa päivittää manuaalisesti.
+* _Merkki_: rahayksikön symboli (esim. $ tai €)
+* _ISO-koodi_: rahayksikön ISO-koodi (esim. USD Yhdysvaltojen dollareille). Kenttä on vapaaehtoinen. Jos kenttä on tyhjä, Koha käyttää Rahayksikkö-kenttään lisättyä koodia.
+* _Välilyönti erottajana symbolin ja arvon välissä_: jos tähän laitetaan valinta, lisätään Kohan näytöillä arvon ja symbolin väliin välilyönti, esim. 10,90 € sen sijaan että se näytettäisiin 10,90€.
+* _Valuuttamerkki ennen arvoa_: jos tähän laitetaan valinta, näytetään rahayksikön symboli ennen hintaa, esim. €10,90 sen sijaan että se olisi 10,90 €.
+* _Aktiivinen_: valitse tämä, jos rahayksikkö on oletusarvoinen rahayksikkö järjestelmässäsi. Huomioi, että vain yksi rahayksikkö voidaan merkitä aktiiviseksi ja sillä pitää olla Kurssin arvona 1.
+
+Tallenna tiedot valitsemalla _OK_.
+
 ## 30. Budjetit
 
 ## 31. Tilit
