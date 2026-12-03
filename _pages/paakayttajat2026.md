@@ -22,6 +22,7 @@ Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Anneli Österman (Koha-
   * Onko ongelma vai ei: [Käsittele varausryhmänä -valinta näkyy myös nidevarausta tehdessä](https://github.com/KohaSuomi/Koha-26x/issues/148)
   * [IntranetUserCSS](https://github.com/KohaSuomi/Koha-26x/wiki/IntranetUserCSS):t käyty läpi. Wikiin on kirjattuna vain muuttuneet ja tarpeettomat rimpsut.
   * JS-rimpsujen osalta käykää omanne läpi ja jos niissä on ongelmia, huhuilkaa Versionvaihto-kanavalla, kenen tekemä se on ja kuka voisi sen korjata. Korjatun rimpsun voisi sitten laittaa [IntranetUserJS-kirjastoon](https://koha-suomi.fi/dokumentaatio/intranetuserjs/).
+* Oletusvaraussääntö ja damaged-tilat. [Damaged-tilan näkyminen verkkokirjastossa #36](https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/36) on priorisoitu sijalle 2, mutta meillä näyttäisi olevan nyt toinen ratkaisu Finnan saatavuusnäkyvyyteen oletusvaraussäännön kautta. Kannattaisiko tämä Finna-kehitysehdotus laittaa jäihin, kunnes asia käsitellään uudestaan. Ehkä damaged-arvo halutaankin mieluummin näkyvän ei-saatavilla.
 
 Lähtö Lapista (muutetaan tästä lähtien kiertäväksi aloitus, ensi kerralla OUTI, sitten Siili jne)
 
