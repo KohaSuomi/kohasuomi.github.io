@@ -43,7 +43,7 @@ Lähtö Lapista (muutetaan tästä lähtien kiertäväksi aloitus, ensi kerralla
 * Kehitetty tarkan haun tulossivulle toiminto, joka luo “Näytä niteet”-napin. Valitsemalla hakutuloksista tietueita checkboxilla ja klikkaamalla luotua nappia avautuu valittujen tietueiden nidelistaus Kohan nidehakuun. Toimii vasta 26.05-versiossa, lisätty IntranetUserJS-kirjastoon: [IntranetUserJS](https://koha-suomi.fi/dokumentaatio/intranetuserjs/#lis%C3%A4%C3%A4-tarkan-haun-hakutulokset-sivulle-nappi-jolla-tehd%C3%A4%C3%A4n-nidehaku-valituista-tietueista)
 * Muuten normaalia ylläpitoa, käyty läpi omassa ylläpidossa olevat CSS:t ja JS:t versionvaihtoa varten.
 
-**Vaara*
+**Vaara**
 * Normaalia ylläpitoa
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-49) - [Palaa sivun alkuun](/paakayttajat2026)
