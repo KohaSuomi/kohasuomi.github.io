@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 49
 
 Aika: Ti 1.12.2026 klo 9.15<br />
-Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Anneli Österman (Koha-Suomi), Kati Sillgren (Helle), Hanna Ikonen (Lumme), Reetta Pihlaja (Siilinjärvi), Erika Miettinen ja Elina Uotila (Kirkes), Janne Seppänen ja Lauri Hänninen (Lastu)
+Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Anneli Österman (Koha-Suomi), Kati Sillgren (Helle), Hanna Ikonen (Lumme), Reetta Pihlaja (Siilinjärvi), Erika Miettinen ja Elina Uotila (Kirkes), Janne Seppänen ja Lauri Hänninen (Lastu), Auli Rantasalo (Vaara)
 
 **Yhteiset**
 * [Konsoliin virheilmoitus cookiesta](https://github.com/KohaSuomi/Koha-26x/issues/140)
@@ -42,6 +42,9 @@ Lähtö Lapista (muutetaan tästä lähtien kiertäväksi aloitus, ensi kerralla
 **Lastu**
 * Kehitetty tarkan haun tulossivulle toiminto, joka luo “Näytä niteet”-napin. Valitsemalla hakutuloksista tietueita checkboxilla ja klikkaamalla luotua nappia avautuu valittujen tietueiden nidelistaus Kohan nidehakuun. Toimii vasta 26.05-versiossa, lisätty IntranetUserJS-kirjastoon: [IntranetUserJS](https://koha-suomi.fi/dokumentaatio/intranetuserjs/#lis%C3%A4%C3%A4-tarkan-haun-hakutulokset-sivulle-nappi-jolla-tehd%C3%A4%C3%A4n-nidehaku-valituista-tietueista)
 * Muuten normaalia ylläpitoa, käyty läpi omassa ylläpidossa olevat CSS:t ja JS:t versionvaihtoa varten.
+
+**Vaara*
+* Normaalia ylläpitoa
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-49) - [Palaa sivun alkuun](/paakayttajat2026)
 
