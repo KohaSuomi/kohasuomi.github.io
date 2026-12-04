@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 49
 
 Aika: Ti 1.12.2026 klo 9.15<br />
-Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Anneli Österman (Koha-Suomi), Kati Sillgren (Helle), Hanna Ikonen (Lumme), Reetta Pihlaja (Siilinjärvi), Erika Miettinen ja Elina Uotila (Kirkes), Janne Seppänen ja Lauri Hänninen (Lastu), Auli Rantasalo (Vaara)
+Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Anneli Österman (Koha-Suomi), Kati Sillgren (Helle), Hanna Ikonen (Lumme), Reetta Pihlaja (Siilinjärvi), Erika Miettinen ja Elina Uotila (Kirkes), Janne Seppänen ja Lauri Hänninen (Lastu), Auli Rantasalo (Vaara), Tuomas Kunttu ja Roosa Väisänen (Kyyti)
 
 **Yhteiset**
 * [Konsoliin virheilmoitus cookiesta](https://github.com/KohaSuomi/Koha-26x/issues/140)
@@ -45,6 +45,10 @@ Lähtö Lapista (muutetaan tästä lähtien kiertäväksi aloitus, ensi kerralla
 
 **Vaara**
 * Normaalia ylläpitoa
+
+**Kyyti**
+* Jos haluaa esim. esineissä näkymään kuvia, niin onko Kohassa mitään paikkaa kuvatiedostoille? - Ei ole, pitää olla jossain ulkoisessa järjestelmässä
+* Kohan itsepalvelulainauksessa ei ole toiminnallisuutta saada palautuskuittia. Onko mahdollista saada? - Muilla kirjastoilla ei ole tarvetta tälle. Jos oikein tarpeellinen, niin tehdään kehitysehdotus, niin mietitään sitten toteutusta. 
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-49) - [Palaa sivun alkuun](/paakayttajat2026)
 
