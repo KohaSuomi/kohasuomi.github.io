@@ -10,6 +10,16 @@ title: 'Koha-Suomen pääkäyttäjäryhmän muistiot 2026'
 
 Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on aina uusin muistio.
 
+
+## Viikko 50
+
+Aika: Ti 8.12.2026 klo 9.15<br />
+Läsnä:
+
+**Yhteiset**
+* [Salasanan vaihtokehotus kaikille](https://github.com/KohaSuomi/Koha/discussions/2595)
+* Versionvaihdon uusien ominaisuuksien läpikäynti ja tallennus
+
 ## Viikko 49
 
 Aika: Ti 1.12.2026 klo 9.15<br />
