@@ -20,6 +20,8 @@ Läsnä:
 * [Salasanan vaihtokehotus kaikille](https://github.com/KohaSuomi/Koha/discussions/2595)
 * Versionvaihdon uusien ominaisuuksien läpikäynti ja tallennus
 
+[Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-50) - [Palaa sivun alkuun](/paakayttajat2026)
+
 ## Viikko 49
 
 Aika: Ti 1.12.2026 klo 9.15<br />
