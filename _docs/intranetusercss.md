@@ -220,6 +220,27 @@ Versio: 26.05
 tr#hold_reminder_message { display:none; }
 ```
 
+### Piilota Kaukolaina-viestityypit asiakaslomakkeelta ja viestiasetuksista
+
+
+Tarpeellisuus: Vapaaehtoinen<br />
+Versio: 26.05
+
+```
+/* Kaukolainan saapumisilmoituksen piilotus asiakkaan viestiasetuksista muokkauksessa ja tiedot-sivulla */
+tr#ill_ready_message {display: none;}
+```
+
+```
+/* Kaukolaina ei saatavilla -ilmoituksen piilotus asiakkaan viestiasetuksista muokkauksessa ja tiedot-sivulla */
+tr#ill_unavailable_message {display: none;}
+```
+
+```
+/* Kaukolaina on päivitetty -ilmoituksen piilotus asiakkaan viestiasetuksista muokkauksessa ja tiedot-sivulla */
+tr#ill_update_message {display: none;}
+```
+
 ### Piilota Kooste-sarake asiakkaan viestiasetuksista
 
 Tarpeellisuus: Suositeltava<br />
