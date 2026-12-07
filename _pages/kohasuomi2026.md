@@ -25,6 +25,14 @@ Läsnä: Pasi, Emmi, Lari, Ari, Olli, Anneli
 ### Muut asiat
 * Hakuhistoria-tiedotus
 
+### Viikolla 49 tehtyä
+
+#### Emmi
+
+- [Kaikkien asiakastietojen haun esto - ksdev/ks-0143-KOHA-467-prevent-search-for-all-patrons](https://github.com/KohaSuomi/Koha-26x/issues/32): Haku-painikkeen lukkiutuminen korjattu ja kehotuksen "Täytä tämä kenttä" ulkoasu yhtenäistetty muiden vastaavien kehotusten mukaiseksi.
+- [Asetus AllowRenewalLimitOverride ei toimi kuvatunlaisesti](https://github.com/KohaSuomi/Koha-26x/issues/144): Selvitetty kuinka eri estojen näkyminen taulukossa toimii.
+- Floatrules-järjestelmäasetuksen parannusta
+- Yhteisöpalaveri 2.12.2026
 
 ## Viikko 49
 
