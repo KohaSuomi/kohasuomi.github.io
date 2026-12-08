@@ -34,6 +34,16 @@ Läsnä: Pasi, Emmi, Lari, Ari, Olli, Anneli
 - Floatrules-järjestelmäasetuksen parannusta
 - Yhteisöpalaveri 2.12.2026
 
+#### Johanna
+
+- [Kyyti: kaukolainamoduulin käyttöönotto tuotantokannassa](https://github.com/KohaSuomi/Koha/issues/2585): vastuutettu; kommentoitu, että kaukolainamoduuli on lisätty tuotantoon.
+- [Lumme: kaukolainamoduulin käyttöönotto tuotannossa](https://github.com/KohaSuomi/Koha/issues/2586): vastuutettu; kommentoitu, että kaukolainamoduuli on lisätty tuotantoon.
+- [Kirjemuotoiset saapumisilmoitukset eivät muodostu](https://github.com/KohaSuomi/Koha-26x/issues/142): kommentoitu Suomi.fi-viestipohjan toiminnasta ja liitetty kaksi kyselyä.
+- [Virheellisistä EditX-sanomista ei tule sähköposti-ilmoitusta](https://github.com/KohaSuomi/koha-plugin-editx/issues/21): tiketti suljettu.
+- [Tietosuojan vaikutusarviointi Koha Rovaniemi 8.12. mennessä.](https://github.com/KohaSuomi/koha-suomi-utility/issues/183): vastuutettu.
+- [Turpeat import_records -taulut](https://github.com/KohaSuomi/koha-suomi-utility/issues/191): kommentoitu import_records-taulujen kasvusta ja ehdotettu cleanup_database.pl-ajon lisäämistä.
+- koha-plugin-bibframe-manager: kehitetty Bibframe-hakutoimintoa (hakusuodattimet, peitekuvat, nide- ja saatavuustiedot, näppäimistösaavutettavuus, välilyöntien ja ulkoasun säätö), lisätty julkisen BIBFRAME-URI-resolverin ja konfiguroitavan perus-URI:n tuki, parannettu tietueen yksityiskohtien modaalia (klikattavat URI:t, otsikon koko, täytteet), korjattu UTF-8-tulostus ja XSLT-kielikoodien normalisointi, nopeutettu MARC→Bibframe-muunnosta poistamalla resurssikohtaiset host-skannaukset, sekä tehty käyttöliittymän ja työkalusivun parannuksia.
+
 ## Viikko 49
 
 Aika: Ma 30.11. klo 9<br/>
