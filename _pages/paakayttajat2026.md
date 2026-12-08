@@ -19,7 +19,7 @@ Läsnä:
 **Yhteiset**
 * [Salasanan vaihtokehotus kaikille](https://github.com/KohaSuomi/Koha/discussions/2595)
 * [Uusia CSS-piilotuksia kaukolainojen viestityypeille](https://koha-suomi.fi/dokumentaatio/intranetusercss/#piilota-kaukolaina-viestityypit-asiakaslomakkeelta-ja-viestiasetuksista). Viestitystapojen poisto tietokannasta piilottaa tiedot Finnasta, mutta Kohan virkailijaliittymässä viestityyppien kohdalle tulee viivat. Jos koko rivin haluaa pois näkyvistä, pitää ne piilottaa CSS:llä.
-* Versionvaihdon uusien ominaisuuksien läpikäynti ja tallennus
+* [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-50) - [Palaa sivun alkuun](/paakayttajat2026)
 
