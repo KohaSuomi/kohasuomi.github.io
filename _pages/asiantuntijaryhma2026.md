@@ -18,9 +18,15 @@ Asiantuntijaryhmän valitsee kerran vuodessa Koha-Suomen hallitus.
 ## Esityslista 11/2026
 
 Aika: Tiistai 8.12.2026 klo 13<br />
-Läsnä:
+Läsnä: Ari, Anni, Hanna, Roosa, Janne, Kati, Anneli, Noora, Elina, Leena, Emmi
 
 ### 1. Ajankohtaiset
+
+Hallituksen seminaari ja vuoden viimeinen kokous tällä viikolla, Satakirjastojen liittyminen asialistalla. Tarkoitus aloittaa projekti tammikuussa. Kuunteluoppilaat mukaan asiantuntijaryhmän ja pääkäyttäjien kokouksiin.
+
+Olli Kautonen joulukuun ajan harjoittelussa.
+
+Katariina Pohto aloittaa 1.1.2027 yhtiön palkkalistoilla tehden sekä kehittäjän että pääkäyttäjän töitä.
 
 ### 2. Tiekartan uudistus
 
@@ -37,6 +43,8 @@ Jatketaan tiekartan läpikäyntiä ja käydään läpi tikettien kuvaukset ja ov
 ### 4. Muut asiat
 
 ### 5. Seuraava kokous
+
+Ma 18.1.2027 klo 13
 
 ## Muistio 10/2026
 
