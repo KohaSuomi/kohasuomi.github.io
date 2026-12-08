@@ -14,7 +14,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 50
 
 Aika: Ti 8.12.2026 klo 9.15<br />
-Läsnä:Leena Kinnunen, Pia Kusmin, Maria Joona ja Mauri Aittaniemi (Lappi), 
+Läsnä:Leena Kinnunen, Pia Kusmin, Maria Joona ja Mauri Aittaniemi (Lappi), Kati Sillgren (Helle), 
 
 **Yhteiset**
 * [Salasanan vaihtokehotus kaikille](https://github.com/KohaSuomi/Koha/discussions/2595)
