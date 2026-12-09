@@ -12,6 +12,8 @@ Tällä sivulla on kirjastoille tarkoitettuja ohjeita ja hyviä käytäntöjä K
 
 [Koha-Suomen tietosuoja- ja turvaperiaatteet](/dokumentaatio/tietosuojaperiaatteet/) omalla sivullaan.
 
+[Koha-Suomi Oy:n tietosuojaseloste](/dokumentaatio/tietosuojaseloste/) omalla sivullaan.
+
 ## Yleistä
 
 Koha-käyttöön suositeltava selain on Firefox ESR (Extended Support Release). Selainta on Kohaa käytettäessä hyvä käyttää yksityisen selauksen tilassa (Private Browsing). Kuten normaalia, linkkien seuraamisessa tulee noudattaa varovaisuutta eikä "epämääräisiä" linkkejä tule koskaan avata.
