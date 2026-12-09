@@ -15,12 +15,18 @@ Koha-Suomen asiantuntijaryhmään kuuluvat kokouksesta 8/2026 lähtien Leena Kin
 
 Asiantuntijaryhmän valitsee kerran vuodessa Koha-Suomen hallitus.
 
-## Esityslista 11/2026
+## Muistio 11/2026
 
 Aika: Tiistai 8.12.2026 klo 13<br />
-Läsnä:
+Läsnä: Anni Mäki-Mantila (Vaski-kirjastot), Hanna Ikonen (Lumme-kirjastot), Roosa Väisänen (Kyyti-kirjastot), Janne Seppänen (Lastu-kirjastot), Kati Sillgren (Helle-kirjastot), Noora Valkonen (OUTI-kirjastot), Elina Uotila (Kirkes-kirjastot), Leena Kinnunen (Lapin kirjasto), Ari Mäkiranta, Anneli Österman ja Emmi Takkinen (Koha-Suomi Oy)
 
 ### 1. Ajankohtaiset
+
+Hallituksen seminaari ja vuoden viimeinen kokous pidetään tällä viikolla, asialistalla on mm. Satakirjastojen liittyminen. Tarkoitus aloittaa Satakirjastojen projekti tammikuussa. Heiltä tulee kuunteluoppilaat mukaan asiantuntijaryhmän ja pääkäyttäjien kokouksiin heti projektin alettua.
+
+Olli Kautonen joulukuun ajan harjoittelussa Koha-Suomessa.
+
+Katariina Pohto aloittaa 1.1.2027 yhtiön palkkalistoilla tehden sekä kehittäjän että pääkäyttäjän töitä.
 
 ### 2. Tiekartan uudistus
 
@@ -28,15 +34,23 @@ Jatketaan tiekartan läpikäyntiä ja käydään läpi tikettien kuvaukset ja ov
 
 [Alustava versio uudesta Tiekartta-projektista](https://github.com/orgs/KohaSuomi/projects/23)
 
+**Päätös**: Käytiin läpi tiketit, suljettiin tarpeettomat tai valmiit. Tiekartta menee seuraavaksi Koha-Suomen hallituksen tarkasteltavaksi.
+
 ### 3. Käsiteltävät kehitysehdotukset
 * [Kohan itsepalvelutoimintoon huomautus uudelleen käsiteltävästä niteestä #2536](https://github.com/KohaSuomi/Koha/issues/2536)
   * Siirretty edellisestä kokouksesta.
+  * **Päätös**: Toteutetaan. Tutkitaan, voiko näytettvän viestin määrittämisessä käyttää jotain tapaa muokata ilmoitusta kirjasto- tai kimppakohtaisesti, esim. HTML-muokkaukset -toiminnolla.
 * [Arkistoitujen taulujen säilytysaika #2506](https://github.com/KohaSuomi/Koha/issues/2506) 
   * Jatketaan asian käsittelyä.
+  * **Päätös**: Arkistotaulujen säilytysajaksi päätettiin viisi vuotta. Vanhempia ei tarvitse säilyttää.
 
 ### 4. Muut asiat
 
+Ei muita asioita
+
 ### 5. Seuraava kokous
+
+Ma 18.1.2027 klo 13
 
 ## Muistio 10/2026
 
