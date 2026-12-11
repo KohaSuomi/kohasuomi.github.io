@@ -40,8 +40,6 @@ Lari
     [7.12.] Ajettu tuotantoon ja nextille:  MariaDB [lummeprod]> delete from message_transports where letter_code = 'ILL_REQUEST_UPDATE'; Query OK, 3 rows affected (0.008 sec)  Viestiasetus näkyy vielä virkailijaliittymässä, mutta sille ei voi nyt lisätä toimitustapaa.
 
   * [OUTI: Ylimääräisten viestiasetusten poistaminen](https://github.com/KohaSuomi/Koha/issues/2593) https://github.com/KohaSuomi/Koha/issues/2593
- 
-
     [8.12.] Päätimme devaajapalaverissa, että ei aleta poistamaan noita itiva/phone-transporteja kun ne saa piiloon järjestelmäasetuksilla. Expiry noticeille olisi viisainta tehdä Finnan päässä piilotus, jotta tulevassa versiossa ei sitten lakkaa tilien vanhentumisviestien lähetys. 
 
     [8.12.] Ajoin jo nextille nuo:  MariaDB [outinext]> delete from message_transports where letter_code = 'ILL_REQUEST_UPDATE'; Query OK, 2 rows affected (0.007 sec)  MariaDB [outinext]> delete from message_transports where letter_code = 'HOLDDGST'; Query OK, 3 rows affected (0.003 sec)  HOLDDGST:n poiston seurauksena:  <img width="1448" height="492" alt="image" src="https://github.com/user-attachments/assets/40748e0e-d6e8-492a-bbd7-82a4c7c7ba24" />  Ennen noutoilmoituksien perässä luki ", kooste ei käytössä", nyt se on poistui. Kaukolainan päivitys ei näkynyt vaihtoehdoissa ennen ajoakaan.
