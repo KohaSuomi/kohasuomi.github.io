@@ -91,6 +91,8 @@ Pääkäyttäjäryhmä kokoontuu kerran viikossa ja mukana ovat kaikki kimppojen
 
 Koha-Suomen kuvailuryhmä kokoontuu noin kerran kuussa keskustelemaan ja päättämään ajankohtaisista kuvailuun liittyvistä asioista.
 
+[Koha-Suomen kuvailuryhmän 2027 muistiot](/kuvailuryhma2027)
+
 [Koha-Suomen kuvailuryhmän 2026 muistiot](/kuvailuryhma2026)
 
 [Koha-Suomen kuvailuryhmän 2025 muistiot](/kuvailuryhma2025)
