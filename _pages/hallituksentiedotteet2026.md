@@ -12,6 +12,30 @@ title: 'Hallituksen tiedotteet 2026'
 Tällä sivulla on Koha-Suomen hallituksen tiedotteet vuodelta 2026. Ylimmäisenä on aina uusin tiedote.
 
 
+## Koha-Suomi hallituksen kokous 9/2026
+
+11.12.2026
+
+Hei, ja joulunalusterveiset Koha-Suomen hallitukselta!
+
+Kokoonnuimme eilen torstaina 10.12. seminaariin jossa pohdimme strategiaa ja tiekarttaa teidän ja asiantuntijaryhmien antamien kommenttien pohjalta, ja samoilla linjoilla olimme. Koha-Suomen ydinviestinä on olla Yhteinen Koha, jossa edistämme yhteistä sujuvaa toimintaa ja avoimuutta,  olemme ammattitaitoisia, palvelumme ovat selkeitä ja huolehdimme henkilöstön hyvinvoinnista.
+
+Hallituksen kokouksessa mm.
+
+* todettiin että taloustilanne on hyvä ja korotuspaineita osakasmaksulle ei ole
+* Hyväksyttiin ensi vuoden talous- ja toimintasuunnitelma 
+* Päätettiin osakeannista Sata-kirjastojen kunnille ja näin ollen Sata kirjastojen käyttöönotto kohan osalta pääsee etenemään. Toivotetaan Sata-kirjastot tervetulleeksi Koha-perheeseen!
+
+Liitteenä toimitusjohtajan raportti tutustuttavaksi.
+
+Rauhaisaa joulunaikaa kaikille!
+
+Yst. Nina Sipola<br />
+Koha-Suomi Oy:n hallituksen pj
+
+Toimitusjohtajan raportti 9/2026: [Toimitusjohtajan raportti 9.pdf](https://github.com/user-attachments/files/36213781/Toimitusjohtajan.raportti.9.pdf)
+
+
 ## Koha-Suomen hallituksen tiedote 8/2026
 
 20.11.2026
