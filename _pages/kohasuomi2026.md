@@ -25,7 +25,44 @@ Läsnä:
 ### Muut asiat
 * Pääkäyttäjäkanavalla tuli toive, että maanantaisin kerrottaisiin esim. pääkäyttäjien kanavalla, ketä ovat kyseisellä viikolla päivystysvuorossa.
 * Versionvaihdon tilannekatsaus
-  * Käydään läpi mikä tilanne meillä on, jaetaan tikettejä uusiks jos tarvis yms. 
+  * Käydään läpi mikä tilanne meillä on, jaetaan tikettejä uusiks jos tarvis yms.
+
+### Viikolla 50 tehtyä
+
+Lari
+
+  Tiketit
+
+  * [Vaara: Kontiolahden kirjastoauton automaatti & SIP2-tunnukset](https://github.com/KohaSuomi/Koha/issues/2588) https://github.com/KohaSuomi/Koha/issues/2588
+    [7.12.] Lisätty uusi toimipiste-id ja määritetty tälle uudelle tunnukselle sip-konfiguraatioon.
+
+  * [Lumme: Kaukolainapyynnön päivitys -viestityypin poisto](https://github.com/KohaSuomi/Koha/issues/2589) https://github.com/KohaSuomi/Koha/issues/2589
+    [7.12.] Ajettu tuotantoon ja nextille:  MariaDB [lummeprod]> delete from message_transports where letter_code = 'ILL_REQUEST_UPDATE'; Query OK, 3 rows affected (0.008 sec)  Viestiasetus näkyy vielä virkailijaliittymässä, mutta sille ei voi nyt lisätä toimitustapaa.
+
+  * [OUTI: Ylimääräisten viestiasetusten poistaminen](https://github.com/KohaSuomi/Koha/issues/2593) https://github.com/KohaSuomi/Koha/issues/2593
+ 
+
+    [8.12.] Päätimme devaajapalaverissa, että ei aleta poistamaan noita itiva/phone-transporteja kun ne saa piiloon järjestelmäasetuksilla. Expiry noticeille olisi viisainta tehdä Finnan päässä piilotus, jotta tulevassa versiossa ei sitten lakkaa tilien vanhentumisviestien lähetys. 
+
+    [8.12.] Ajoin jo nextille nuo:  MariaDB [outinext]> delete from message_transports where letter_code = 'ILL_REQUEST_UPDATE'; Query OK, 2 rows affected (0.007 sec)  MariaDB [outinext]> delete from message_transports where letter_code = 'HOLDDGST'; Query OK, 3 rows affected (0.003 sec)  HOLDDGST:n poiston seurauksena:  <img width="1448" height="492" alt="image" src="https://github.com/user-attachments/assets/40748e0e-d6e8-492a-bbd7-82a4c7c7ba24" />  Ennen noutoilmoituksien perässä luki ", kooste ei käytössä", nyt se on poistui. Kaukolainan päivitys ei näkynyt vaihtoehdoissa ennen ajoakaan.
+
+    [10.12.] Ajettu tuotantoon:  MariaDB [outiprod]> delete from message_transports where letter_code = 'ILL_REQUEST_UPDATE'; Query OK, 2 rows affected (0.005 sec)  MariaDB [outiprod]> delete from message_transports where letter_code = 'HOLDDGST'; Query OK, 3 rows affected (0.004 sec) 
+
+  * [G1613 add processing for no_block issues' existing reserves by SIP config -ominaisuus SIP2-tunnusten virkailijaliittymähallintaan](https://github.com/KohaSuomi/Koha-26x/issues/149) https://github.com/KohaSuomi/Koha-26x/issues/149
+    [8.12.] https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38955
+
+    [8.12.] Testattavana Nexteillä on SIP-tunnusten hallintanäkymässä uusi asetus No-block existing reserve handling:  <img width="800" height="152" alt="image" src="https://github.com/user-attachments/assets/4f30bfc0-e3f9-41fc-b89b-59d52fa743d7" /
+
+  * [Bug 42180 - Add patron lookup tool to SIP2 account creation](https://github.com/KohaSuomi/Koha-26x/issues/138) https://github.com/KohaSuomi/Koha-26x/issues/138
+    [10.12.] Toinen Koha-Suomen koodimuutos rikkoi tämän toiminnan ja tämän muutoksen koodissa ei ollutkaan vika. Yhteensopimaton koodi on korjattu ja tämä ominaisuus on taas testattavana nexteillä.  Testaus:  Testaa, että uutta sip-tiliä luodessa (https://*-next.koha-suomi.fi/cgi-bin/koha/sip2/accounts/add) Staff userid for SIP2 authentication-ikkunasta käynnistyy asiakashaku, joka listaa järjestelmään tallennettuja asiakastilejä, jotka täsmäävät hakukentän tekstiin.
+
+  * [OUTI: Jääkärinkankaan ovikoneelle uusi SIP2](https://github.com/KohaSuomi/Koha/issues/2602) https://github.com/KohaSuomi/Koha/issues/2602
+    [10.12.] Uusi sip-tunnus lisätty sip-palvelinkonfiguraatioon. Käytettävissä huomisesta alkaen.
+
+  Kommitit
+
+  * KohaSuomi/Koha-26x
+    * `d200b77` [8.12.] KS26-1613 noblock issue processing for existing reserves for SIP accounts
 
 ## Viikko 50
 
