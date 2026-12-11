@@ -12,6 +12,8 @@ Alla löydät linkit Koha-Suomen erilaisten ryhmien muistioihin.
 
 ## Koha-Suomen hallituksen tiedotteet
 
+[Koha-Suomen hallituksen vuoden 2027 tiedotteet](/hallituksentiedotteet2027)
+
 [Koha-Suomen hallituksen vuoden 2026 tiedotteet](/hallituksentiedotteet2026)
 
 [Koha-Suomen hallituksen vuoden 2025 tiedotteet](/hallituksentiedotteet2025)
