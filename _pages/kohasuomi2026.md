@@ -24,6 +24,8 @@ Läsnä:
 
 ### Muut asiat
 * Pääkäyttäjäkanavalla tuli toive, että maanantaisin kerrottaisiin esim. pääkäyttäjien kanavalla, ketä ovat kyseisellä viikolla päivystysvuorossa.
+* Versionvaihdon tilannekatsaus
+  * Käydään läpi mikä tilanne meillä on, jaetaan tikettejä uusiks jos tarvis yms. 
 
 ## Viikko 50
 
