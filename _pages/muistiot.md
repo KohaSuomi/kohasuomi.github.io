@@ -28,6 +28,8 @@ Alla löydät linkit Koha-Suomen erilaisten ryhmien muistioihin.
 
 ## Koha-Suomen asiantuntijaryhmä
 
+[Asiantuntijaryhmän vuoden 2027 muistiot](/asiantuntijaryhma2027)
+
 [Asiantuntijaryhmän vuoden 2026 muistiot](/asiantuntijaryhma2026)
 
 [Asiantuntijaryhmän vuoden 2025 muistiot](/asiantuntijaryhma2025)
