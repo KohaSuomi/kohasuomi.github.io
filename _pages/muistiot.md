@@ -57,6 +57,8 @@ Alla löydät linkit Koha-Suomen erilaisten ryhmien muistioihin.
 
 Koha-Suomen henkilökunta kokoontuu päivittäin. Maanantaisin on pidempi palaveri ja muina päivinä n. 15 minuutin tilannekatsaus.
 
+[Koha-Suomen vuoden 2027 muistiot](/kohasuomi2027)
+
 [Koha-Suomen vuoden 2026 muistiot](/kohasuomi2026)
 
 [Koha-Suomen vuoden 2025 muistiot](/kohasuomi2025)
