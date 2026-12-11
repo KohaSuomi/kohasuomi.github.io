@@ -75,6 +75,8 @@ Koha-Suomen henkilökunta kokoontuu päivittäin. Maanantaisin on pidempi palave
 
 Pääkäyttäjäryhmä kokoontuu kerran viikossa ja mukana ovat kaikki kimppojen pääkäyttäjät, jotka mukaan pääsevät. Palavereissa Koha-Suomi tiedottaa muutoksista, keskustellaan erilaisista ongelmista ja ajatuksista sekä kerrotaan jokaisen kimpan kuulumiset.
 
+[Pääkäyttäjien vuoden 2027 muistiot](/paakayttajat2027)
+
 [Pääkäyttäjien vuoden 2026 muistiot](/paakayttajat2026)
 
 [Pääkäyttäjien vuoden 2025 muistiot](/paakayttajat2025)
