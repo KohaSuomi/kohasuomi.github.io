@@ -16,6 +16,7 @@ Aika: Ti 15.12.2026 klo 9.15<br />
 Läsnä: 
 
 **Yhteiset**
+* [Mukavaan joulunaikaa ja kiitos kuluneesta vuodesta!](https://github.com/KohaSuomi/Koha/discussions/2609)
 * [Viikon 51 päivitys](https://github.com/KohaSuomi/Koha/discussions/2608)
 * Päivystäjät ilmoittavat pääkäyttäjien kanavalla jatkossa maanantaisin, ketkä ovat sillä viikolla päivystäjinä. Viesti kiinnitetään kanavalle, joten se löytyy kiinnitetyistä viesteistä. Jos viikolla kiinnitetään useampi viesti, näkyy viimeisein kiinnitys kanavan yläreunassa. Vanhemmat näkyvät, kun katsoo kaikki kiinnitetyt viestit.
 * [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
