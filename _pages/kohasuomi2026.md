@@ -27,6 +27,7 @@ Läsnä: Ari, Anneli, Emmi, Johanna, Kodo, Pasi, Lari, Olli
   * Päivystäjä(t) ilmoittavat itsensä pääkäyttäjä-kanavalla viikon aluksi. 
 * Versionvaihdon tilannekatsaus
   * Käydään läpi mikä tilanne meillä on, jaetaan tikettejä uusiks jos tarvis yms.
+* Viikon 51 päivitys
 
 ### Viikolla 50 tehtyä
 
