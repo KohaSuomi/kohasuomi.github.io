@@ -31,7 +31,7 @@ Läsnä: Ari, Anneli, Emmi, Johanna, Kodo, Pasi, Lari, Olli
 
 ### Viikolla 50 tehtyä
 
-Lari
+#### Lari
 
   Tiketit
 
@@ -63,6 +63,12 @@ Lari
 
   * KohaSuomi/Koha-26x
     * `d200b77` [8.12.] KS26-1613 noblock issue processing for existing reserves for SIP accounts
+
+#### Emmi
+
+- [Vaski: Reviren käyttämä SFTP-palvelin vaihtuu](https://github.com/KohaSuomi/Koha/issues/2597): Vaihto tehty palvelimelle ja varmistettu, että laskut lähetetään edelleen eteenpäin normaalisti.
+- Koha-Suomen ominaisuuksien tiketöiminen yhteisöön.
+- Asiantuntijapalaveri 8.12.2026
 
 ## Viikko 50
 
