@@ -17,13 +17,14 @@ Muistioiden laadinnassa voidaan hyödyntää huhtikuusta 2026 alkaen kielimallei
 ## Viikko 51
 
 Aika: Ma 14.12.2026 klo 9<br/>
-Läsnä:
+Läsnä: Ari, Anneli, Emmi, Johanna, Kodo, Pasi, Lari, Olli
 
 ### Vastuuttomat tiketit
 * [kaikki tiketit](https://github.com/issues?q=is%3Aopen+is%3Aissue+owner%3AKohaSuomi+archived%3Afalse+sort%3Aupdated-desc+no%3Aassignee+-repo%3AKohaSuomi%2FBugiton+-repo%3AKohaSuomi%2FFinna-kehitysehdotukset)
 
 ### Muut asiat
 * Pääkäyttäjäkanavalla tuli toive, että maanantaisin kerrottaisiin esim. pääkäyttäjien kanavalla, ketä ovat kyseisellä viikolla päivystysvuorossa.
+  * Päivystäjä(t) ilmoittavat itsensä pääkäyttäjä-kanavalla viikon aluksi. 
 * Versionvaihdon tilannekatsaus
   * Käydään läpi mikä tilanne meillä on, jaetaan tikettejä uusiks jos tarvis yms.
 
