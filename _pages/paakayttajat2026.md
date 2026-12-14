@@ -10,17 +10,27 @@ title: 'Koha-Suomen pääkäyttäjäryhmän muistiot 2026'
 
 Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on aina uusin muistio.
 
+## Viikko 51
+
+Aika: Ti 15.12.2026 klo 9.15<br />
+Läsnä: 
+
+**Yhteiset**
+* [Viikon 51 päivitys](https://github.com/KohaSuomi/Koha/discussions/2608)
+* Päivystäjät ilmoittavat pääkäyttäjien kanavalla jatkossa maanantaisin, ketkä ovat sillä viikolla päivystäjinä. Viesti kiinnitetään kanavalle, joten se löytyy kiinnitetyistä viesteistä. Jos viikolla kiinnitetään useampi viesti, näkyy viimeisein kiinnitys kanavan yläreunassa. Vanhemmat näkyvät, kun katsoo kaikki kiinnitetyt viestit.
+* [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
+
+[Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-51) - [Palaa sivun alkuun](/paakayttajat2026)
 
 ## Viikko 50
 
 Aika: Ti 8.12.2026 klo 9.15<br />
-Läsnä:Leena Kinnunen, Pia Kusmin, Maria Joona ja Mauri Aittaniemi (Lappi), Kati Sillgren (Helle), Hanna Ikonen (Lumme), Erika Miettinen ja Elina Uotila (Kirkes), Auli Rantasalo (Vaara), Pirkko-Liisa Lauhikari, Katariina Pohto ja Piia Semenoff (OUTI)
+Läsnä: Leena Kinnunen, Pia Kusmin, Maria Joona ja Mauri Aittaniemi (Lappi), Kati Sillgren (Helle), Hanna Ikonen (Lumme), Erika Miettinen ja Elina Uotila (Kirkes), Auli Rantasalo (Vaara), Pirkko-Liisa Lauhikari, Katariina Pohto ja Piia Semenoff (OUTI)
 
 **Yhteiset**
 * [Salasanan vaihtokehotus kaikille](https://github.com/KohaSuomi/Koha/discussions/2595)
 * [Uusia CSS-piilotuksia kaukolainojen viestityypeille](https://koha-suomi.fi/dokumentaatio/intranetusercss/#piilota-kaukolaina-viestityypit-asiakaslomakkeelta-ja-viestiasetuksista). Viestitystapojen poisto tietokannasta piilottaa tiedot Finnasta, mutta Kohan virkailijaliittymässä viestityyppien kohdalle tulee viivat. Jos koko rivin haluaa pois näkyvistä, pitää ne piilottaa CSS:llä.
 * Oletusvaraussääntö ja damaged-tilat. [Damaged-tilan näkyminen verkkokirjastossa #36](https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/36) on priorisoitu sijalle 2, mutta meillä näyttäisi olevan nyt toinen ratkaisu Finnan saatavuusnäkyvyyteen oletusvaraussäännön kautta. Laitoimme Finna-kehitysehdotuksen jäihin, kunnes asia käsitellään uudestaan. Ehkä damaged-arvo halutaankin mieluummin näkyvän ei-saatavilla. Vaskista laitettiin viestiä Finna-tukeen.
-
 * [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-50) - [Palaa sivun alkuun](/paakayttajat2026)
