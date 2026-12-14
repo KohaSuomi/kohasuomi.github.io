@@ -70,6 +70,32 @@ Läsnä: Ari, Anneli, Emmi, Johanna, Kodo, Pasi, Lari, Olli
 - Koha-Suomen ominaisuuksien tiketöiminen yhteisöön.
 - Asiantuntijapalaveri 8.12.2026
 
+#### Anneli
+##### Testaus ja kehittäminen
+* Testasin tietuenäyttöjen mukautuksia ja uusia ominaisuuksia.
+* Kävin läpi tikettejä, testasin korjauksia ja kirjoitin testisuunnitelmia.
+* Testasin [tikettiä #56](https://github.com/KohaSuomi/Koha-26x/issues/56).
+* Selvitin varausten massapoiston siirtymistä taustatöihin ja havaitsin, ettei toiminto käyttäydy odotetusti.
+* Kommentoin [tikettiä #149](https://github.com/KohaSuomi/Koha-26x/issues/149) terminologian näkökulmasta.
+* Tein [tikettiin #154](https://github.com/KohaSuomi/Koha-26x/issues/154) liittyvän käännösmuutoksen.
+* Tarkistin versionvaihdon Uutta-wikin sisältöjä ja kävin läpi aiempia tarkistusmerkintöjä.
+
+##### Pääkäyttäjien tukeminen ja selvitystyö
+* Kävin pääkäyttäjien kanssa läpi version 26.05 uusia ominaisuuksia ja tallensin läpikäynnin Youtubeen.
+* Käsittelin Lapin kirjaston tarvitsemia raportteja.
+* Laadin raportin käyttäjistä, jotka eivät olleet vielä vaihtaneet salasanaansa, ja ehdotin pääkäyttäjille jatkotoimenpiteitä.
+* Laadin salasanan vaihtamiseen liittyvän tiedotteen.
+
+##### Kokoukset ja yhteistyö
+* Osallistuin asiantuntijaryhmän ja kuvailuryhmän kokouksiin.
+* Seurasin Finna-kehityksen tilannekatsausta.
+
+##### Tiedottaminen ja dokumentointi
+* Julkaisin asiantuntijaryhmän muistion ja tiedotin siitä.
+* Julkaisin hallituksen tiedotteen.
+* Valmistelin seuraavan vuoden muistioiden pohjat.
+* Tein joulukortin.
+
 ## Viikko 50
 
 Aika: Ma 7.12.2026 klo 9<br/>
