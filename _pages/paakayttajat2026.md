@@ -19,6 +19,9 @@ Läsnä:
 * [Mukavaan joulunaikaa ja kiitos kuluneesta vuodesta!](https://github.com/KohaSuomi/Koha/discussions/2609)
 * [Viikon 51 päivitys](https://github.com/KohaSuomi/Koha/discussions/2608)
 * Päivystäjät ilmoittavat pääkäyttäjien kanavalla jatkossa maanantaisin, ketkä ovat sillä viikolla päivystäjinä. Viesti kiinnitetään kanavalle, joten se löytyy kiinnitetyistä viesteistä. Jos viikolla kiinnitetään useampi viesti, näkyy viimeisein kiinnitys kanavan yläreunassa. Vanhemmat näkyvät, kun katsoo kaikki kiinnitetyt viestit.
+* Pohdittavaksi: [Bug 42112 - Add option when changing a patron's category: allow choosing what to do for the expiry date and messaging preferences #152](https://github.com/KohaSuomi/Koha-26x/issues/152)
+  * Onko tarvetta tuoda muutos meille?
+  * Perimmäinen kysymys taitaa olla, halutaanko painaa Peruuta vai Vahvista?
 * [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-51) - [Palaa sivun alkuun](/paakayttajat2026)
