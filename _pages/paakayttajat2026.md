@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 51
 
 Aika: Ti 15.12.2026 klo 9.15<br />
-Läsnä: Reetta Pihlaja (Siilinjärvi), Leena Kinnunen, Maria Joona ja Pia Kusmin (Lappi), Hanna Ikonen (Lumme), Erika Miettinen ja Elina Uotila (Kirkes)
+Läsnä: Reetta Pihlaja (Siilinjärvi), Leena Kinnunen, Maria Joona ja Pia Kusmin (Lappi), Hanna Ikonen (Lumme), Erika Miettinen ja Elina Uotila (Kirkes), Anneli Österman ja Emmi Takkinen (Koha-Suomi)
 
 **Yhteiset**
 * [Mukavaan joulunaikaa ja kiitos kuluneesta vuodesta!](https://github.com/KohaSuomi/Koha/discussions/2609)
@@ -22,7 +22,9 @@ Läsnä: Reetta Pihlaja (Siilinjärvi), Leena Kinnunen, Maria Joona ja Pia Kusmi
 * Pohdittavaksi: [Bug 42112 - Add option when changing a patron's category: allow choosing what to do for the expiry date and messaging preferences #152](https://github.com/KohaSuomi/Koha-26x/issues/152)
   * Onko tarvetta tuoda muutos meille?
   * Perimmäinen kysymys taitaa olla, halutaanko painaa Peruuta vai Vahvista?
+  * Päätös: tuodaan muutos testattavaksi
 * [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
+  * osa wikistä jäi vielä käymättä läpi, joten läpikäyntiä jatketaan vielä seuraavalla viikolla ti 22.12.2026 viikkopalaverissa.
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-51) - [Palaa sivun alkuun](/paakayttajat2026)
 
