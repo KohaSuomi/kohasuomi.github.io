@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 51
 
 Aika: Ti 15.12.2026 klo 9.15<br />
-Läsnä: Reetta Pihlaja (Siilinjärvi)
+Läsnä: Reetta Pihlaja (Siilinjärvi), Leena Kinnunen, Maria Joona ja Pia Kusmin (Lappi),
 
 **Yhteiset**
 * [Mukavaan joulunaikaa ja kiitos kuluneesta vuodesta!](https://github.com/KohaSuomi/Koha/discussions/2609)
