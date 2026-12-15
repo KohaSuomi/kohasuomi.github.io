@@ -56,6 +56,99 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
+### Palautuksen pikanäppäimet käyttöön ilman näppäinyhdistelmää
+
+Mahdollistaa pikanäppäinten käytön palautuksessa pelkällä näppäimessä olevalla kirjaimella.<br />
+
+Tarpeellisuus: Vapaaehtoinen<br />
+Versio: 25.05
+
+```
+/* Palautuksen pikanäppäimet käyttöön ilman näppäinyhdistelmää. */
+if (window.location.pathname == '/cgi-bin/koha/circ/returns.pl') {
+// modalKeyMap ordered by their appearance in the DOM
+const modalKeyMap = {
+    'circ-needsconfirmation-modal': { 89: 'y', 78: 'n' },
+    'wrong-transfer-modal': { 89: 'y', 80: 'p', 88: 'x' },
+    'hold-found1': { 89: 'y', 80: 'P' }, // I and x don't work for some reason. Ignore is kinda useless here and cancelling the hold is not a good idea. So only Y and P are used.
+    'item-transfer-modal': { 89: 'y', 78: 'n' }, // P is not set normally. It is only set if there is a tranfer already in place, but if there is then the wrong-tarnsfer-modal is used. So only Y and N are used.
+    'hold-found-modal': { 89: 'Y', 80: 'p', 73: 'I' },
+    'recalled': { 89: 'Y', 80: 'P' },
+    'recalledwaiting': { 89: 'Y', 80: 'P', 73: 'I' } 
+};
+// check if a modal is visible based on its classes or offsetParent
+  function isVisibleModal(modal) {
+    return modal &&
+      (modal.classList.contains('in') || // Bootstrap 3
+      modal.classList.contains('show') || // Bootstrap 4+
+      modal.offsetParent !== null); // Fallback: visible in layout
+  }
+// get all visible modals in the order they appear in the modalKeyMap
+  function getVisibleModals() {
+    return Object.keys(modalKeyMap)
+      .map(id => document.getElementById(id))
+      .filter(isVisibleModal);
+  }
+// get the modal that is currently on top (the last one in the visible modals list)
+  function getTopModal() {
+    const visible = getVisibleModals();
+    if (!visible.length) return null;
+
+    return visible[visible.length - 1];
+  }
+// check if the shelf search input is focused to avoid triggering shortcuts while typing
+  function isShelfSearchFocused() {
+    const activeEl = document.activeElement;
+    return !!(activeEl &&
+      (activeEl.classList.contains('vs__search') || activeEl.closest('.vs__search')));
+  }
+
+  let keydownTimer = null;
+  let keydownCount = 0;
+  let pendingKeydownEvent = null;
+
+// trigger the modal shortcut based on the keydown event and the top modal's key map
+  function triggerModalShortcut(e) {
+    const topModal = getTopModal();
+    if (!topModal) return;
+    const keyMap = modalKeyMap[topModal.id];
+    const accesskey = keyMap && keyMap[e.which];
+    if (accesskey) {
+      $(`div#${topModal.id} button[accesskey="${accesskey}"]`).first().trigger('click');
+      $(`input#barcode`).val('');
+    }
+  }
+
+// schedule the modal shortcut to be triggered after a short delay, allowing for multiple keydown events to be counted
+  function scheduleModalShortcut(e) {
+    keydownCount += 1;
+    pendingKeydownEvent = e;
+
+    if (keydownTimer) {
+      clearTimeout(keydownTimer);
+    }
+
+    keydownTimer = setTimeout(function() {
+      if (keydownCount === 1 && pendingKeydownEvent) {
+        triggerModalShortcut(pendingKeydownEvent);
+      }
+
+      keydownCount = 0;
+      pendingKeydownEvent = null;
+      keydownTimer = null;
+    }, 100);
+  }
+
+// main event listener for keydown events to trigger modal shortcuts
+  $(document).off("keydown.kohaModalShortcuts")
+    .on("keydown.kohaModalShortcuts", function(e) {
+      if (isShelfSearchFocused()) return;
+      scheduleModalShortcut(e);
+    });
+
+}
+```
+
 ---
 
 ## Asiakkaan muokkausnäyttö
