@@ -19,7 +19,7 @@ Kaukolainapyynnön voi tehdä Kaukolainamoduulin etusivulla kohdasta _Uusi kauko
 ![Kaukolainapyynnön lomake](/assets/files/docs/Kaukolainaus/kaukolainat1.png)
 
 * Valitse kaukolainapyynnön tyyppi: Kirja, Luku, Lehti, Lehtiartikkeli, Opinnäytetyö, Kokous, DVD, Muu, Yleinen resurssi.
-  * Kirja-tyyppinen pyyntö lisää tietokantaan tietueen syötetyillä tiedoilla käyttäen FA-kuvailupohjaa.
+  * Kirja-tyyppinen pyyntö lisää tietokantaan tietueen syötetyillä tiedoilla käyttäen FA-kuvailupohjaa. Muita tyyppejä käytettäessä ei synny kuvailutietuetta.
   * Kimpassasi on voitu piilottaa osa kaukolainpyynnön tyypeistä. 
 * Eri tyypit tuovat näkyville erilaisia kenttiä. Täytä tarpeelliset kentät.
 
