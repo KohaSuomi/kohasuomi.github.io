@@ -68,6 +68,7 @@ Piilottaa asiakastiedon automaattisen ehdotuksen kaukolainapyyntöä tehdessä
 #illrequests.ill ul#ui-id-1 li.ui-menu-item { display: none; } 
 ```
 
+Piilottaa Uusi kaukolainapyyntö -lomakkeen tyyppi-valikosta muut vaihtoehdot kuin kirja ja lehtiartikkeli. Muut kuin kirja-valinnat eivät luo tietokantaan kuvailutietuetta, joten ne päätettiin piilottaa. Tarvittaessa ne voi jättää näkyville, mutta kannattaa silloin huomoida tuo, ettei niistä synny kuvailutietuetta, jolle voisi sitten lisätä lainattavan niteen.
 ```
 /* Piilota uusi kaukolainapyyntö-lomakkeen tyyppi-valikosta muut vaihtoehdot kuin kirja ja lehtiartikkeli */
 body#illrequests select#type option[value="chapter"],
@@ -697,7 +698,7 @@ Finnaan tehdään uudet lomakkeet kaukolainapyynnölle ja uusimislomakkeelle. Li
 
 ### Lomakkeet
 
-Alla olevat koodit viedään oman tuotannossa olevan näkymän tiedostoon local/config/vufind/FeedbackForms.yaml ja muokataan oman kimpan tietojen mukaisiksi.
+Alla olevat koodit viedään Finnassa oman tuotannossa olevan näkymän tiedostoon local/config/vufind/FeedbackForms.yaml ja muokataan oman kimpan tietojen mukaisiksi.
 
 HUOM! Lataa ensisijaisesti alla oleva txt-tiedosto, koska silloin koodin asettelu pysyy paremmin kasassa. Jos lomake ei tule näkyville siitä huolimatta, tarkista, että Finnan yaml-tiedostossa on sisennykset oikein.
 
