@@ -13,7 +13,7 @@ Tältä sivulta löydät Koha-Suomen asiantuntijaryhmän vuoden 2027 muistiot. U
 
 ## Esityslista 1/2027
 
-Aika: Tiistai 18.1.2027 klo 13<br />
+Aika: Maanantai 18.1.2027 klo 13<br />
 Läsnä:
 
 ### 1. Ajankohtaiset
