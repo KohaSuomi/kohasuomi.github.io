@@ -17,6 +17,7 @@ Läsnä:
 
 **Yhteiset**
 * [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
+* [Versionvaihdon tiedote 1](https://github.com/KohaSuomi/Koha/discussions/2615)
 
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-52) - [Palaa sivun alkuun](/paakayttajat2026)
 
