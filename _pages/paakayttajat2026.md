@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 52
 
 Aika: Ti 22.12.2026 klo 9.15<br />
-Läsnä: Leena Kinnunen ja Pia Kusmin (Lappi), Anni Mäki-Mantila (Vaski), Elina Uotila (Kirkes)
+Läsnä: Leena Kinnunen ja Pia Kusmin (Lappi), Anni Mäki-Mantila (Vaski), Elina Uotila (Kirkes), Reetta Pihlaja (Siilinjärvi)
 
 **Yhteiset**
 * [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
@@ -26,6 +26,9 @@ Läsnä: Leena Kinnunen ja Pia Kusmin (Lappi), Anni Mäki-Mantila (Vaski), Elina
 
 **Vaski**
 * Huomattu, että silloin kun varausten vanhanemisaikaa pidennettiin kolmesta viiteen vuoteen, on tietokantaan jäänyt varauksia joissa patron_expiration_date-kentässä on edelleen vanha, kolmen vuoden mukaan laskettu vanhenemispäivä. Vaski tekee tukipyynnön, jos päivämäärät saataisiin päivitettyä vastaamaan expirationdate-kenttää.
+
+**Siilinjärvi**
+* Ei mainittavaa
   
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-52) - [Palaa sivun alkuun](/paakayttajat2026)
 
