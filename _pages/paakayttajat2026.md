@@ -13,12 +13,17 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 52
 
 Aika: Ti 22.12.2026 klo 9.15<br />
-Läsnä:
+Läsnä: Leena Kinnunen ja Pia Kusmin (Lappi), 
 
 **Yhteiset**
 * [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
 * [Versionvaihdon tiedote 1](https://github.com/KohaSuomi/Koha/discussions/2615)
 
+**Lappi**
+* Kittilässä otettu käyttöön Aikalockerin ulkoautomaatti (varausten nouto ja palautus)
+* Käyttäjätunnusten läpikäyntiä
+* Muuten normaalia ylläpitoa
+  
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-52) - [Palaa sivun alkuun](/paakayttajat2026)
 
 ## Viikko 51
