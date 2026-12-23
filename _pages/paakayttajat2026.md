@@ -32,6 +32,9 @@ Läsnä: Leena Kinnunen ja Pia Kusmin (Lappi), Anni Mäki-Mantila (Vaski), Lauri
 
 **Lastu**
 * Rauhallista joulua, ei mainittavaa
+
+**Kirkes**
+* Tietohallinnon suunnalta tullut toivetta ip-osoiterajauksesta Kohan käyttöön. Laite- ja käyttäjäkohtainen käyttäjävarmenne kuitenkin rajaa pääsyn juuri oikeille ihmisille paljon paremmin kuin pelkkä ip-osoiterajaus. 
   
 [Palaa muistion alkuun](https://koha-suomi.fi/paakayttajat2026#viikko-52) - [Palaa sivun alkuun](/paakayttajat2026)
 
