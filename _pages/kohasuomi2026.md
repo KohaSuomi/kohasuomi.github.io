@@ -21,7 +21,12 @@ Läsnä: Ari, Anneli, Lari, Kodo, Olli, Emmi
 ### Vastuuttomat tiketit
 * [kaikki tiketit](https://github.com/issues?q=is%3Aopen+is%3Aissue+owner%3AKohaSuomi+archived%3Afalse+sort%3Aupdated-desc+no%3Aassignee+-repo%3AKohaSuomi%2FBugiton+-repo%3AKohaSuomi%2FFinna-kehitysehdotukset)
 
+### Viikolla 52 tehtyä
 
+#### Emmi
+
+* [Kaukolaina-taulukon haku-kentässä tulee Virhe 500](https://github.com/KohaSuomi/Koha-26x/issues/160): Selvitetty, tuotu yhteisöstä korjaus, joka vaikuttaisi korjanneen ongelman.
+* [Vahvalla tunnistautumisella asiakkaaksi rekisteröityminen](https://github.com/KohaSuomi/koha-plugin-strong-identification/issues/1): Lomaketta jatkettu validoinnin osalta.
 
 ## Viikko 52
 
@@ -33,6 +38,16 @@ Läsnä: Anneli, Kodo, Olli, Emmi, Pasi
 
 ### Viikolla 51 tehtyä
 
+#### Emmi
+
+* [Asetus AllowRenewalLimitOverride ei toimi kuvatunlaisesti](https://github.com/KohaSuomi/Koha-26x/issues/144): Huomautustekstistä puuttui välilyönti ja piste, korjattu.
+* [Uusinta-sarakkeesta katoaa valinta-ruudut, kun uusii lainan maksurajoituksen ohittamalla](https://github.com/KohaSuomi/Koha-26x/issues/155): Tutkittu ja todettu, että ongelma toistuu yhteisössä. Tehty muutos sinne ja tuotu sen nexteille testattavaksi.
+* [Lappi: Kittilän pääkirjaston Kirjastomaatin asennus ja tunnukset](https://github.com/KohaSuomi/Koha/issues/2601): Tunnukset poistettu.
+* [SIP-tunnuksen poisto](https://github.com/KohaSuomi/Koha/issues/2612): Tunnukset poistettu.
+* kuinka GDPR tiketti testataan
+* [Vahvalla tunnistautumisella asiakkaaksi rekisteröityminen](https://github.com/KohaSuomi/koha-plugin-strong-identification/issues/1): Lomakkeen tekeminen aloitettu
+* Kehittäjien ohjeisiin päivitetty tarkempi kuvaus uuden Koha-ympäristön rakentamisen kanssa toimimiseen.
+* Yhteisöpalaveri 16.12.2026
 
 ## Viikko 51
 
