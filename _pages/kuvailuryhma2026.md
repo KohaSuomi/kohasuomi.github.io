@@ -9,6 +9,51 @@ title: 'Koha-Suomen kuvailuryhmän muistiot 2026'
 ---
 
 
+## Kuvailuryhmän muistio 9/2026 ##
+
+Aika: 9.12.2026 klo 13.15–14.30
+
+Osallistujat: Mauri Aittaniemi (Lappi), Merja Hakulinen (Lumme), pj. Antti Heikkinen (OUTI), Marjukka Laapotti (Lastu), Marja Leskinen (Vaara), Tarja Mäkinen (Kyyti), Johanna Ranta (Kyyti), Anna Viitanen (Vaski), Timo Väisänen (Kirkes), Anneli Österman (Koha-Suomi), Raisa Laitala (OUTI, kohta 2)
+
+Poissa: Pasi Hynninen (Helle)
+
+### Asialista ###
+
+#### 1.	Kokouksen avaus ja sihteerin valinta ####
+
+Mauri Aittaniemen sihteerivuoro siirtyi edellisvuorosta tälle kerralle.
+
+#### 2.	Kohti yhteistä metatietoa -hanke ####
+
+Kohti yhteistä metatietoa -hankkeessa on kyse kuvailutyön organisoinnista. Raisa Laitala esitteli, missä ollaan menossa tällä hetkellä. Hän on kerännyt tietoa, miten tällä hetkellä aineiston kuvailu on järjestetty eri Kohan kirjastokimpoissa ja otti tarkennuksia vastaan myös etäkokouksessa. Parhaillaan Raisalla oli selvityksessä, mikä on sopivin aika hankkeen työpajoille. Resurssisyistä kokoontumiseen voi osallistua vain yksi henkilö jokaisesta kirjastokimpasta. Antti kertoi Kohan käsittelyaikojen raportista, josta voi tarkastella mihin suuntaan käsittelyajat Koha-kirjastoissa yleensä ovat kehittymässä. Pian saadaan vuoden 2026 raportti, jolloin kehittyvä trendi tulee varmaankin selvemmäksi. Antti kävi myös lyhyen tarkastelun eri aineistojen käsittelyaikoihin. Vaikutti siltä että käsittelyajat olisivat pidentyneet. Etäkokouksessa todettiin, että heti kun teoksen kieli on jokin muu kuin suomi, käsittelyajat tuntuvat venyvän kohtuuttoman pitkiksi. Lisäksi käsittelyaikoihin vaikuttaa työajan vähyys.
+
+#### 3.	Kuulumiskierros ####
+<ul>
+  <li><b>Kirkes:</b> 001-003-korjaukset tehty (tietueet, joissa on kentissä samat merkinnät). </li>
+  <li><b>Kyyti:</b> 001-003-korjauksia tehty, Kotkassa vielä korjattavia. </li>
+  <li><b>Lappi:</b> Korjattu 001-003-tuplia ja yhdistelty sekä poistettu osakohteita, joita jäljellä joulukuussa vähän alle 150 000. </li>
+  <li><b>Lastu:</b> 001-003-korjaukset ja emottomat osakohteet hoidettu. Kuvailijat ja uutuusaineiston käsittelijät siirtyvät ensi vuonna toisiin tiloihin pääkirjaston peruskorjauksen takia. </li>
+  <li><b>Lumme:</b> 001-003-korjauksista jäljellä enää 20 riviä. Emottomia osakohteita ollut 20 000, nyt enää noin 2000. </li>
+  <li><b>OUTI:</b> 001-003-korjaukset tehty. Tuplatietueita on yhä järjestelmässä. Oulussa vaihtuu yksi kuvailija ensi vuoden helmikuussa. </li>
+  <li><b>Vaara:</b> Korjauksissa on edistytty, mutta tuplatietueita on vielä paljon. Emottomien osakohteiden kanssa on jo tilanne hyvä. Joensuun kaupungin pääkirjastoon on tulossa peruskorjaus. Korjattu myös virheellisiä ykl-luokkia 28.9.26 Melindan me-luetteloijat -listalle saapuneen sähköpostin mukaan. Keskusteltiin lisäksi Kirjastopalvelun takautuvista korjauksista muuttuneiden asiasanojen ja ykl-luokkien osalta. Kirjastopalvelu korjaa yhtä vuotta nuoremmat tietueet, mutta siitä vanhemmat pitää korjata itse TäTissä ja viedä tietueet Melindaan. Antti muistutti, että korjaustyöhön on erilaisia hakuraportteja olemassa. </li>
+  <li><b>Vaski:</b> Kiirettä on ollut, kuvailijoita on vaihtunut. 001-003-korjauksia enää 146 kohdetta. Emottomia osakohteita on jonkin verran, muutamia satoja. </li>
+</ul>
+
+#### 4. Muita asioita ####
+<ul>
+  <li>Matrixin/Elementin kuvailuryhmän kanavalta puuttuu vielä kuvailijoita. Anneli on tehnyt Elementin opastus/esittelyvideon <a href="https://www.youtube.com/watch?v=y2KW-N47hvQ" target="_blank">Koha-Suomen Youtube-kanavalle</a>. Lisäksi sovittiin, että korjausviesteihin reagoidaan Matrixissa jollakin sopivalla tavalla (esim. peukuttamalla), jotta näkee, että asia on hoidossa niillä kirjastoilla, joita asia koskee. </li>
+  <li>600§v-kentän fiktio-termin siivous TäTissä on hidasta, koska joukossa on ruotsinkielistä kaunoa ja kirjoja, joilla sama ISBN. Oltiin sitä mieltä, että tämä asia ei ole niin kiireellinen ja voidaan odottaa yhteistietokantaa. </li>
+  <li>Finton automaattiset sanastokorjaukset eivät ole päivittyneet YSO-paikkojen osalta kenttiin 257 (tuottajan maa) ja 370 (luomispaikk). Antti on ilmoittanut tästä marraskuussa <a href="https://github.com/KohaSuomi/Koha/issues/511" target="_blank">Tietokannan tietojen siivousautomatiikkaa tietueille -tikettiin </a> ja kysynyt, onko näitä kenttiä huomioitu korjauksissa. </li>
+  <li>KaTi-työryhmällä tulossa vielä kokous joulukuussa. [Lisäys 17.12.: Tämä kokous on pidetty 15.12. ja siinä käsiteltiin tulevan yhteistietokannan tietueiden yhdistämistä ja muun muassa tässä huomioon otettavia paikallisia kenttämerkintöjä.] </li>
+  <li>Tiketti: <a href="https://github.com/KohaSuomi/Koha/issues/2591" target="_blank">Tietuenäyttöjen mukautus: Jos kenttää 370 on toistettu, näytetään vain ensimmäinen toistuma </a> </li>
+</ul>
+
+#### 5.	Seuraava kokous keskiviikkona 13.1.2027 klo 13.15 ####
+
+Johanna Räisä tulee esittelemään Kohaan luotua Bibframe Manageria.
+
+
+---
 ## Kuvailuryhmän muistio 8/2026 ##
 
 Aika: 11.11.2026 klo 13.15–14.10
@@ -36,8 +81,7 @@ Sihteeriksi valittiin Merja Hakulinen. Mauri Aittaniemen vuoro siirtyy seuraaval
   <li>600§v-kentän tieto näkyy Finnan Genre-fasetissa </li>
   <li>Kentässä käytettiin muinoin termiä fiktio fiktiivisissä henkilöissä </li>
   <li>Siivotaanko nyt vai joskus myöhemmin? </li>
-  <li>TäTissä ja Vaskissa yli 4000 tietuetta, OUTIssa n. 1800 </li>
-</ul>
+  <li>TäTissä ja Vaskissa yli 4000 tietuetta, OUTIssa n. 1800 
 Keskusteltuamme asiasta päätimme, että ensin siivotaan TäTi. Sen jälkeen kukin kimppa voi siivota omat paikalliskantansa. Antti käsittelee TäTin tietueet ja ilmoittaa sitten muille. Vanhentunut fiktio-termi ei ole kuitenkaan aiheuttanut ongelmia. Kaikilla kimpoilla ei ole ollenkaan näkyvissä Genre-fasettia Finnassa.
 
 #### 4.	Kohti yhteistä metatietoa -hanke ####
