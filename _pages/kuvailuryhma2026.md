@@ -43,7 +43,7 @@ Kohti yhteistä metatietoa -hankkeessa on kyse kuvailutyön organisoinnista. Rai
 <ul>
   <li>Matrixin/Elementin kuvailuryhmän kanavalta puuttuu vielä kuvailijoita. Anneli on tehnyt Elementin opastus/esittelyvideon <a href="https://www.youtube.com/watch?v=y2KW-N47hvQ" target="_blank">Koha-Suomen Youtube-kanavalle</a>. Lisäksi sovittiin, että korjausviesteihin reagoidaan Matrixissa jollakin sopivalla tavalla (esim. peukuttamalla), jotta näkee, että asia on hoidossa niillä kirjastoilla, joita asia koskee. </li>
   <li>600§v-kentän fiktio-termin siivous TäTissä on hidasta, koska joukossa on ruotsinkielistä kaunoa ja kirjoja, joilla sama ISBN. Oltiin sitä mieltä, että tämä asia ei ole niin kiireellinen ja voidaan odottaa yhteistietokantaa. </li>
-  <li>Finton automaattiset sanastokorjaukset eivät ole päivittyneet YSO-paikkojen osalta kenttiin 257 (tuottajan maa) ja 370 (luomispaikk). Antti on ilmoittanut tästä marraskuussa <a href="https://github.com/KohaSuomi/Koha/issues/511" target="_blank">Tietokannan tietojen siivousautomatiikkaa tietueille -tikettiin </a> ja kysynyt, onko näitä kenttiä huomioitu korjauksissa. </li>
+  <li>Finton automaattiset sanastokorjaukset eivät ole päivittyneet YSO-paikkojen osalta kenttiin 257 (tuottajan maa) ja 370 (luomispaikka). Antti on ilmoittanut tästä marraskuussa <a href="https://github.com/KohaSuomi/Koha/issues/511" target="_blank">Tietokannan tietojen siivousautomatiikkaa tietueille -tikettiin </a> ja kysynyt, onko näitä kenttiä huomioitu korjauksissa. </li>
   <li>KaTi-työryhmällä tulossa vielä kokous joulukuussa. [Lisäys 17.12.: Tämä kokous on pidetty 15.12. ja siinä käsiteltiin tulevan yhteistietokannan tietueiden yhdistämistä ja muun muassa tässä huomioon otettavia paikallisia kenttämerkintöjä.] </li>
   <li>Tiketti: <a href="https://github.com/KohaSuomi/Koha/issues/2591" target="_blank">Tietuenäyttöjen mukautus: Jos kenttää 370 on toistettu, näytetään vain ensimmäinen toistuma </a> </li>
 </ul>
@@ -81,7 +81,8 @@ Sihteeriksi valittiin Merja Hakulinen. Mauri Aittaniemen vuoro siirtyy seuraaval
   <li>600§v-kentän tieto näkyy Finnan Genre-fasetissa </li>
   <li>Kentässä käytettiin muinoin termiä fiktio fiktiivisissä henkilöissä </li>
   <li>Siivotaanko nyt vai joskus myöhemmin? </li>
-  <li>TäTissä ja Vaskissa yli 4000 tietuetta, OUTIssa n. 1800 
+  <li>TäTissä ja Vaskissa yli 4000 tietuetta, OUTIssa n. 1800 </li>
+</ul>
 Keskusteltuamme asiasta päätimme, että ensin siivotaan TäTi. Sen jälkeen kukin kimppa voi siivota omat paikalliskantansa. Antti käsittelee TäTin tietueet ja ilmoittaa sitten muille. Vanhentunut fiktio-termi ei ole kuitenkaan aiheuttanut ongelmia. Kaikilla kimpoilla ei ole ollenkaan näkyvissä Genre-fasettia Finnassa.
 
 #### 4.	Kohti yhteistä metatietoa -hanke ####
