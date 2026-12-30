@@ -607,6 +607,8 @@ näkyy sen jälkeen ilmoitus _Kadonnut: Asiakkaan kortti on merkitty kadonneeksi
 
 ![](/assets/files/docs/Asiakkaat/korttikadonnut.png)
 
+Kun asiakkaan kortin merkitsee kadonneeksi, lainaamisen ja varaamisen lisäksi estyvät myös omatoimikirjastoon sekä verkkokirjastoon kirjautuminen. 
+
 Merkinnän voi poistaa, kun asiakkaan henkilöllisyys on tarkastettu ja todettu kirjastokortti löytyneeksi tai tarvittaessa vaihdettu asiakkaalta kirjastokortti kokonaan uudeksi. 
 Huomautuksen saa pois, kun valitsee _Kadonnut kortti_ -kohtaan vaihtoehdon “Ei” ja tallentaa asiakastiedot.
 
