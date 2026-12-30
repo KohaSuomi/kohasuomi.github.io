@@ -32,7 +32,7 @@ Raisa Laitala esitteli, missä ollaan menossa tällä hetkellä. Hän on keränn
   <li><b>Kirkes:</b> 001-003-korjaukset tehty (tietueet, joissa on kentissä samat merkinnät). </li>
   <li><b>Kyyti:</b> 001-003-korjauksia tehty, Kotkassa vielä korjattavia. </li>
   <li><b>Lappi:</b> Korjattu 001-003-tuplia ja yhdistelty sekä poistettu osakohteita, joita jäljellä joulukuussa vähän alle 150 000. </li>
-  <li><b>Lastu:</b> 001-003-korjaukset ja emottomat osakohteet hoidettu. Kuvailijat ja uutuusaineiston käsittelijät siirtyvät ensi vuonna toisiin tiloihin pääkirjaston peruskorjauksen takia. </li>
+  <li><b>Lastu:</b> 001-003-korjaukset ja emottomat osakohteet hoidettu. Kuvailijat ja uutuusaineiston käsittelijät siirtyvät vuonna 2028 toisiin tiloihin pääkirjaston peruskorjauksen takia. </li>
   <li><b>Lumme:</b> 001-003-korjauksista jäljellä enää 20 riviä. Emottomia osakohteita ollut 20 000, nyt enää noin 2000. </li>
   <li><b>OUTI:</b> 001-003-korjaukset tehty. Tuplatietueita on yhä järjestelmässä. Oulussa vaihtuu yksi kuvailija ensi vuoden helmikuussa. </li>
   <li><b>Vaara:</b> Korjauksissa on edistytty, mutta tuplatietueita on vielä paljon. Emottomien osakohteiden kanssa on jo tilanne hyvä. Joensuun kaupungin pääkirjastoon on tulossa peruskorjaus. Korjattu myös virheellisiä ykl-luokkia 28.9.26 Melindan me-luetteloijat -listalle saapuneen sähköpostin mukaan. Keskusteltiin lisäksi Kirjastopalvelun takautuvista korjauksista muuttuneiden asiasanojen ja ykl-luokkien osalta. Kirjastopalvelu korjaa yhtä vuotta nuoremmat tietueet, mutta siitä vanhemmat pitää korjata itse TäTissä ja viedä tietueet Melindaan. Korjaustyöhön on erilaisia hakuraportteja olemassa. </li>
