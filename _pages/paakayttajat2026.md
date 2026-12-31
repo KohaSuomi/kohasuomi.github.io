@@ -13,7 +13,7 @@ Koha-Suomen pääkäyttäjäryhmä kokoontuu kerran viikossa. Ylimmäisenä on a
 ## Viikko 53
 
 Aika: Ti 29.12.2026 klo 9.15<br />
-Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI)
+Läsnä: Piia Semenoff ja Pirkko-Liisa Lauhikari (OUTI), Erika Miettinen (Kirkes)
 
 **Yhteiset**
 * [Versionvaihdon uusien ominaisuuksien](https://github.com/KohaSuomi/Koha-26x/wiki/Uutta-versiossa-26.xx) läpikäynti ja tallennus
